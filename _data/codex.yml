@@ -1,0 +1,71 @@
+# Day the current boss clips were filmed
+filmed: 2026-12-24
+player:
+  - {id: frigate, name: Broadside frigate, img: codex/frigate, text: "Sturdy and even-handed, with the most guns. Lay your side to them and hold it there.", trait: Witch-fire powder, trait_text: "Every third volley is charged. It hits 50% harder and bursts the sea under its target."}
+  - {id: raider, name: Swift raider, img: codex/raider, text: "Small, quick and fragile. Stay on the move and strike from where they are not looking.", trait: Running guns, trait_text: "Your guns load faster the faster you sail, up to 40% at full speed."}
+  - {id: warship, name: Arcane warship, img: codex/warship, text: "Large, slow and tough, built around its spells. Few guns, but magic loads them.", trait: Rune-cut hull, trait_text: "Your spells are 25% stronger, and casting one loads all your guns."}
+fleet:
+  - {id: enemy-raider, name: Raider, img: codex/raider-sea, text: "The common enemy. Closes in, circles at gun range and fires its broadside."}
+  - {id: cutter, name: Cutter, img: codex/cutter-sea, text: "Fast and fragile. Lines up, then charges with its iron ram. Step aside and fire as it runs past."}
+  - {id: bombard, name: Bombard, img: codex/bombard-sea, text: "Keeps its distance and lobs shells where you are heading. Weak up close."}
+  - {id: skiff, name: Skiff, img: codex/skiff, text: "Comes in packs, straight at you, and wrecks itself on your hull."}
+  - {id: gun-skiff, name: Gun skiff, img: codex/gun-skiff, text: "Circles out of reach and stings with one small gun on each side."}
+  - {id: powder-skiff, name: Powder skiff, img: codex/powder-skiff, text: "Full of powder. The crew lights the fuse and jumps. Best shot while still among its friends."}
+  - {id: hook-skiff, name: Hook skiff, img: codex/hook-skiff-sea, text: "Throws a hook and drags on you until the pack catches up. Distance parts the rope."}
+bosses:
+  - {id: kraken, name: The Kraken, img: codex/kraken, clip: clips/now-kraken, omen: Something vast moves below., text: "Bursts up from below, then brings its arms down along marked lanes. Shoot off the arms that lie on the water, and strike when it has spent itself."}
+  - {id: tidewyrm, name: The Tidewyrm, img: codex/tidewyrm, clip: clips/now-tidewyrm, omen: "Scales break the water, and do not end.", text: "Circles, then lunges down lanes. Wounded, it closes its coils around you. Soft while it lies winded. A rock stuns it."}
+  - {id: lantern, name: The Drowned Lantern, img: codex/lantern, clip: clips/now-lantern, omen: "The sky goes dark, and lights come closer.", text: "Its lights strike one by one, then it rises and drinks the sea. Sail out of the stream, or hurt it until it chokes and lies open."}
+  - {id: umibozu, name: Umibozu, img: codex/umibozu, clip: clips/now-umibozu, omen: "The sea goes quiet. Two eyes open in the dark.", text: "Shapes the sea with both hands. Dodge the palm, slip between the twin waves and fire when the monk bows."}
+  - {id: reefback, name: The Reefback, img: codex/reefback, clip: clips/now-reefback, omen: The reef ahead is moving., text: "Shut in its shell, it hurls coral. Shots break the coral off, and the shell with it. Soft when it comes out to breathe, but mind the beak."}
+  - {id: corpse-whale, name: The Corpse Whale, img: codex/corpse-whale, clip: clips/now-corpsewhale, omen: Something long dead swims under the ice., text: "Breathes frost, then dives and stabs up through the sea with its tusk. It must come up to breathe, so wait beside the hole in the ice that bubbles."}
+captains:
+  - {id: warden, name: The Warden, img: codex/warden, clip: clips/now-warden, omen: The warden bars the harbor!, text: "A heavy flagship. Stay off its side when its guns run out, then answer while it reloads."}
+  - {id: tide-caller, name: The Tide Caller, img: codex/tide-caller, clip: clips/now-tidecaller, text: "Sends great waves down a blue lane between volleys. Sail around the end of the wave."}
+  - {id: raid-leader, name: The Raid Leader, img: codex/raid-leader, clip: clips/now-raidleader, text: "A large raider with a crew of its own. Broadsides, and nothing else."}
+  - {id: blackbeard, name: Blackbeard, wip: true, text: "Charges out of his own smoke and throws grenades. Soft once his fuses burn out. Beware three last laps."}
+  - {id: caleuche, name: El Caleuche, wip: true, text: "Raises drowned crews to fight for her, and lies open while she does. Sink them all to break her."}
+  - {id: pale-lady, name: The Pale Lady, wip: true, text: "Fades, glides to your other side and fires two volleys. Spent and soft right after."}
+  - {id: powder-baron, name: The Powder Baron, wip: true, text: "Lays powder kegs across your bow, fights, then lights them all. Two of his own kegs break him."}
+  - {id: red-whaler, name: The Red Whaler, wip: true, text: "Her harpoon drags you into her guns. Break the rope by distance or damage, and strike while the winch is jammed."}
+ambushers:
+  - {id: megalodon, name: Megalodon, img: codex/sea-shark, clip: clips/now-shark, text: "Hunts the Ship Graveyard. Circles as a shadow, then leaps clean out of the water."}
+  - {id: grave-leviathan, name: Grave leviathan, img: codex/sea-bones, text: "What still swims in Leviathan's Grave, long after it should have stopped."}
+  - {id: lurker, name: Lurker, img: codex/sea-lurker, text: "Haunts the deep water of the Drowned City and rises under ships that stay too long."}
+seas:
+  - {id: open-sea, name: The open sea, img: seas/open, text: "Deep blue, honest weather and whoever else is sailing it."}
+  - {id: ship-graveyard, name: The Ship Graveyard, img: seas/graveyard, text: "Grey mist and dead hulls. Megalodons hunt between the wrecks."}
+  - {id: leviathans-grave, name: Leviathan's Grave, img: seas/grave, text: "Oily water over the bones of giants. When the teeth rise, turn hard."}
+  - {id: drowned-city, name: The Drowned City, img: seas/city, text: "Black water, always dusk or later, with drowned towers below."}
+  - {id: ember-sea, name: The Ember Sea, img: seas/ember, text: "Charcoal water, ash for foam and lava under the crust."}
+  - {id: frozen-sea, name: The Frozen Sea, img: seas/frozen, text: "Drifting ice that closes behind you, and something long dead beneath it."}
+life: [Old whale, Pale whale, Black whales, Narwhals, Reef sharks, Porpoises, Dolphins, Seal, Ash turtles, Bone rays, Dusk rays, Lantern jellies, Drowned eels, Silver shoal, Rust snappers, Flying fish, Bone pelicans, Grey geese, Pale herons, Albatross, Frigatebirds, Gulls, Cinder swifts, Drowned bats, Crow flock]
+spells:
+  - {name: "Ball lightning", img: spells/ball-lightning, text: "A slow orb that stuns ships along its way, then bursts and throws back whoever is near."}
+  - {name: "Burning slick", img: spells/burning-slick, text: "A line of burning oil runs out across the sea. Ships that cross it burn and their crews are blinded by smoke."}
+  - {name: "Chain lightning", img: spells/chain-lightning, text: "Lightning leaps from your mast from ship to ship and stops each dead for a moment. Soaked ships take double."}
+  - {name: "Cyclone", img: spells/cyclone, text: "Wanders away from you, pulling ships in and flinging them out. It leaves you alone. Needs deep water, away from shore."}
+  - {name: "Downburst", img: spells/downburst, text: "Wind slams down on the sea after a warning, knocking ships over and swamping small boats. Wind fans fire and chills soaked crews."}
+  - {name: "Drowned hands", img: spells/drowned-hands, text: "Hands from below hold one ship still, and every small boat around it, and lay them open to your guns. Needs deep water, away from shore."}
+  - {name: "Fire ship", img: spells/fire-ship, text: "A burning hulk runs ahead and blows up against the first ship it meets."}
+  - {name: "Frozen sea", img: spells/frozen-sea, text: "Freezes a patch of sea. Enemies stick and freeze in it, and you skate across."}
+  - {name: "Gale", img: spells/gale, text: "A cone of wind blows enemies away from you, throws small boats and tears their cannonballs out of the air. Wind fans fire and chills soaked crews."}
+  - {name: "Great wave", img: spells/great-wave, text: "Rolls away from you, shoving ships aside and throwing small boats."}
+  - {name: "Hailstorm", img: spells/hailstorm, text: "Hail hammers a circle of sea, hurting and chilling every ship under it until it freezes."}
+  - {name: "Glacier", img: spells/iceberg, text: "Bursts up under ships, freezes the water around it and blocks hulls and cannonballs. Fire or a ram shatters it."}
+  - {name: "Kraken's ink", img: spells/ink, text: "A black cloud spreads behind you. Enemies in it cannot see, fire or keep up."}
+  - {name: "Mark of the deep", img: spells/mark, text: "One ship takes 30% more from everything, and your guns and summons go for it first. If it sinks, the sea breaks over those around it."}
+  - {name: "Meteor", img: spells/meteor, text: "A burning rock falls after a moment. Hits hard, throws ships and sets the water alight."}
+  - {name: "Moon tide", img: spells/moon-tide, text: "A ring of moonlit water breaks outward and throws enemies back, and all your spells are ready again."}
+  - {name: "Powder blessing", img: spells/powder-blessing, text: "Loads your guns at once. For a while they reload faster and fire burning shot that shoves ships back. A ring of witch-fire bursts out and burns whoever is close."}
+  - {name: "Ram dash", img: spells/ram-dash, text: "A burst of speed straight ahead. Your bow breaks whatever it hits."}
+  - {name: "Rime breath", img: spells/rime-breath, text: "A cone of freezing mist chills every ship in it and leaves floating ice where it ends. Soaked ships freeze at once."}
+  - {name: "Riptide", img: spells/riptide, text: "The sea swings you around to where you aim and flings you that way. Whoever was close is thrown back."}
+  - {name: "Static hull", img: spells/static-hull, text: "Your hull crackles with lightning: blows hurt less, ships that come close are zapped, and whoever hits you is struck back."}
+  - {name: "Storm call", img: spells/storm-call, text: "The sky darkens and lightning strikes enemies around you for a while. Each strike stops a ship dead for a moment."}
+  - {name: "Abyssal tentacle", img: spells/tentacle, text: "An arm of the deep rises where you aim. It hurls small boats at their friends and crushes larger ships. Needs deep water, away from shore."}
+  - {name: "Thunder broadside", img: spells/thunder-broadside, text: "Both sides fire two volleys of charged shot at once, loaded or not."}
+  - {name: "Tidal surge", img: spells/tidal-surge, text: "A wave carries you ahead, soaks whoever is in the way and shoves them aside."}
+  - {name: "Ward of the deep", img: spells/ward, text: "The sea circles you for a while. It takes half of every blow and throws back whoever comes close."}
+  - {name: "Whirlpool", img: spells/whirlpool, text: "Drags nearby ships in, spins them round and tears at them in its eye. It pulls you in too, but hurts you less. Needs deep water, away from shore."}
+  - {name: "Wind scythes", img: spells/wind-scythes, text: "Blades of wind skim the water and cut the sails of every ship they pass, so they slow down. Wind fans fire and chills soaked crews."}

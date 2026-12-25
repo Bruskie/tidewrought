@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="post">
+<header class="wrap narrow posthead"><p class="when"><a href="{{ '/journal/' | relative_url }}">Journal</a> <time>{{ page.date | date: "%B %-d, %Y" }}</time></p><h1>{{ page.title }}</h1>{% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}</header>
+{% if page.cover %}<div class="wrap cover">{% include pic.html file=page.cover alt=page.title clip=page.cover_clip eager=true %}</div>{% endif %}
+<div class="prose story">
+{{ content }}
+</div>
+<nav class="wrap narrow turn" aria-label="More entries">{% if page.previous %}<a href="{{ page.previous.url | relative_url }}">Earlier: {{ page.previous.title }}</a>{% endif %}{% if page.next %}<a href="{{ page.next.url | relative_url }}">Later: {{ page.next.title }}</a>{% endif %}<a href="{{ '/journal/' | relative_url }}">All entries</a></nav>
+</article>

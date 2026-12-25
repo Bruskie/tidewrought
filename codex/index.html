@@ -1,0 +1,33 @@
+---
+layout: page
+title: Codex
+art: abyss
+lead: The ships you sail, everything that wants to sink them, and the seas they share. All of the art is a work in progress.
+---
+{% assign c = site.data.codex %}
+<nav class="wrap chips jump" aria-label="Codex chapters"><a href="#monsters">Monsters</a><a href="#captains">Captains</a><a href="#your-ships">Your ships</a><a href="#enemy-fleet">Enemy fleet</a><a href="#seas">Seas</a><a href="#spells">Spells</a><a href="#wildlife">Wildlife</a></nav>
+<section class="wrap" id="monsters"><div class="title"><h2>Monsters</h2></div><p class="intro">You get one warning before each of them. It is written under the name. These are the current models from the game, and they will be updated as they improve.</p><div class="foes two">
+{% for s in c.bosses %}{% include foe.html foe=s %}{% endfor %}
+</div><h3 class="sub">Ambushers</h3><p class="intro">These give no warning at all.</p><div class="foes">
+{% for s in c.ambushers %}{% include foe.html foe=s %}{% endfor %}
+</div></section>
+<section class="sea" id="captains"><div class="wrap"><div class="title"><h2>Captains</h2></div><p class="intro">They lead raids, hold harbors, or refuse to stay drowned.</p><p class="intro note">Their ships are works in progress. Some are still being built, the rest need cleaning up.</p><div class="foes">
+{% for s in c.captains %}{% unless s.wip %}{% include foe.html foe=s %}{% endunless %}{% endfor %}
+</div><h3 class="sub">Ships still being built</h3><ul class="todo five">
+{% for s in c.captains %}{% if s.wip %}<li id="{{ s.id }}"><b>{{ s.name }}</b><span>{{ s.text }}</span></li>{% endif %}{% endfor %}
+</ul></div></section>
+<section class="wrap" id="your-ships"><div class="title"><h2>Your ships</h2></div><p class="intro note">Work in progress. These models still need cleaning up and will change.</p><div class="cards three ships">
+{% for s in c.player %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<span class="wiptag">Work in progress</span><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p><p class="trait"><b>{{ s.trait }}</b> {{ s.trait_text }}</p></div></article>{% endfor %}
+</div></section>
+<section class="wrap" id="enemy-fleet"><div class="title"><h2>Enemy fleet</h2></div><p class="intro note">Work in progress. These models still need cleaning up and will change.</p><div class="cards fleet four">
+{% for s in c.fleet %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<span class="wiptag">Work in progress</span><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
+</div></section>
+<section class="wrap" id="seas"><div class="title"><h2>Seas</h2></div><div class="seas">
+{% for s in c.seas %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
+</div></section>
+<section class="sea" id="spells"><div class="wrap"><div class="title"><h2>Spells</h2></div><p class="intro">{{ c.spells.size }} ways to turn the sea against someone. Choose a painting to see the spell in the game.</p><div class="cards three spells" data-first="9">
+{% for s in c.spells %}{% assign n = s.img | remove_first: 'spells/' %}<article><button type="button" data-full="{{ '/assets/media/' | append: s.img | relative_url }}" data-title="{{ s.name }}" data-note="In the current game." data-date="{{ c.filmed | date: '%B %-d, %Y' }}" aria-label="See {{ s.name }} in the game"><img src="{{ '/assets/art/spells/' | append: n | append: '.webp' | relative_url }}" alt="" loading="lazy"></button><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
+</div></div></section>
+<section class="wrap" id="wildlife"><div class="title"><h2>Wildlife</h2></div><p class="intro">Harmless. They scatter from ships and spells.</p><ul class="life">
+{% for n in c.life %}{% assign f = n | slugify | prepend: 'life/' %}<li>{% include pic.html file=f alt=n %}<span>{{ n }}</span></li>{% endfor %}
+</ul></section>

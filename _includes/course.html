@@ -1,0 +1,14 @@
+{%- assign stages = site.data.roadmap.stages -%}
+{%- assign wide = stages.size | times: 100 -%}
+<div class="chart" style="--n:{{ stages.size }}">
+<svg class="route" viewBox="0 0 {{ wide }} 100" preserveAspectRatio="none" aria-hidden="true">
+{%- for s in stages -%}{%- unless forloop.last -%}
+{%- assign x = forloop.index0 | times: 100 | plus: 50 -%}{%- assign m = x | plus: 50 -%}{%- assign z = x | plus: 100 -%}
+{%- assign odd = forloop.index0 | modulo: 2 -%}{%- if odd == 0 -%}{%- assign a = 24 -%}{%- assign b = 60 -%}{%- else -%}{%- assign a = 60 -%}{%- assign b = 24 -%}{%- endif -%}
+<path class="{{ s.state }}" d="M{{ x }} {{ a }}C{{ m }} {{ a }} {{ m }} {{ b }} {{ z }} {{ b }}"/>
+{%- endunless -%}{%- endfor -%}</svg>
+<ol>
+{%- for s in stages %}
+<li class="{{ s.state }}{% if s.goal %} goal{% endif %}"><a href="{{ '/roadmap/' | relative_url }}#{{ s.name | slugify }}"><img src="{{ '/assets/art/stages/' | append: s.art | append: '.webp' | relative_url }}" alt="" width="240" height="240" loading="lazy"><span><b>{{ s.name }}</b><small>{% include state.html s=s %}</small></span></a></li>
+{%- endfor %}
+</ol></div>

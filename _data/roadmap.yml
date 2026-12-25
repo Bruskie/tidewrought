@@ -1,0 +1,75 @@
+# state: done, now or next. art: a picture from assets/art/stages.
+# goal: true marks the stage we are working toward right now.
+aim: The goal is a playable alpha with everything in place. Beta is for fine tuning, and for better visuals and performance across the board. Early access is planned after that, to build the game further with community feedback before release. Playtesting runs along the way.
+stages:
+  - name: Learn to sail
+    state: done
+    art: sail
+    text: A heavy ship that is fun to steer, before anything else existed.
+    items: ["A helm with real weight behind it", "Waves that lift you and slow you down", "Wakes that fit the size of each ship"]
+  - name: Light the cannons
+    state: done
+    art: cannons
+    text: First one enemy and one broadside, then small fights with a mix of ships.
+    items: ["Broadsides from both sides", "Round, chain and heavy shot", "Raiders, cutters and bombards to sink"]
+  - name: Wake the sea
+    state: done
+    art: sea
+    text: Weather, day and night, and six seas that each look and act differently.
+    items: ["From dead calm to tempest", "Surf, drifting ice and big islands", "Whales, birds and other company"]
+  - name: Magic and monsters
+    state: now
+    art: monsters
+    text: Spells, bosses and voyages are in. We are playing them over and over to get them right.
+    items: ["28 spells, with upgrades", "Monsters and captains to hunt", "Six voyages, and a shipyard to fit your ship"]
+  - name: New ships and scenery
+    state: now
+    art: ships
+    text: The old block ships are being swapped for real ones. Better models and textures for the rest of the world come next.
+    items: ["Your ships and most enemies have first new models", "All of them still need cleaning up", "Some boss ships are still to be built", "Islands, forts, wrecks and reefs after that"]
+  - name: Smoother seas
+    state: now
+    art: smooth
+    text: Planning and testing better water, and faster physics so the game stays at 60 frames a second.
+    items: ["Foamier, more torn wakes are first up for testing", "Faster code for water, wakes and ship movement is an experiment for now", "The hard part is a full storm battle, which still dips"]
+  - name: Playable alpha
+    state: next
+    goal: true
+    art: alpha
+    text: The goal of all current work. A game you can play, with everything in place.
+    items: ["Sailing, combat, spells, bosses, voyages and the harbor, all working together", "Art and balance can still be rough"]
+  - name: Alpha playtesting
+    state: next
+    art: playtest
+    text: Players try the alpha, and what they find shapes the beta.
+    items: ["What is fun, what is confusing and what breaks", "Fixes and changes before moving on"]
+  - name: Beta
+    state: next
+    art: polish
+    text: Fine tuning, better visuals and better performance across the board.
+    items: ["Balance and controls", "Cleaner art, models, textures and water", "Smooth performance, even in the biggest storm battles"]
+  - name: Beta playtesting
+    state: next
+    art: ram
+    text: More players and longer sessions, to find what is left to fix.
+    items: ["Testing on more kinds of PCs", "Last changes from player feedback"]
+  - name: Early access
+    state: next
+    art: access
+    text: The plan is to open the game to everyone and keep building it with the community.
+    items: ["Community feedback helps decide what comes next", "If it is well received, deeper gameplay systems and more content"]
+  - name: Release
+    state: next
+    art: beta
+    text: The finished game, shaped by everyone who played it along the way.
+    items: []
+# What needs doing next, most pressing first.
+todo:
+  - {title: Better water, text: "Foam that tears and bubbles behind a ship is the first thing to test."}
+  - {title: A steady 60, text: "Huge storm battles still drop below 60 frames a second. We are trying out faster physics."}
+  - {title: Build five boss ships, text: "Blackbeard, El Caleuche, the Pale Lady, the Powder Baron and the Red Whaler still sail as plain blocks."}
+  - {title: Better scenery, text: "Better textures and models for islands, forts, wrecks, reefs and ruins."}
+  - {title: Give every spell more punch, text: "Each one should help you attack, help you survive and leave a mark on the water."}
+  - {title: Tune the voyages, text: "The only way to make voyages hard in a good way is to sail them again and again."}
+  - {title: Start the campaign, text: "New harbors should open because of what you did at sea."}
+  - {title: Find our own sound, text: "The music and spell sounds are borrowed for now."}

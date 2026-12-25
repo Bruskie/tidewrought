@@ -1,0 +1,136 @@
+# Newest first. One entry per picture or clip.
+#   file:    path under assets/media, without the ending
+#   clip:    true when there is an .mp4 beside the .webp still
+#   group:   Ships, Monsters, Battle, Sea, Harbor or Screens
+#   archive: true moves it from the Gallery to the Archive
+- {title: "Trading broadsides", file: clips/now-duel, clip: true, date: 2026-12-24, group: Battle, note: "Raiders on both sides, and guns on both sides to answer."}
+- {title: "The kraken rises", file: clips/now-kraken, clip: true, date: 2026-12-24, group: Monsters, note: "Its arms come down along the marked lanes."}
+- {title: "Skiffs close in", file: clips/now-swarm, clip: true, date: 2026-12-24, group: Battle, note: "Small boats close in from every side."}
+- {title: "Held by a whirlpool", file: clips/now-spells, clip: true, date: 2026-12-24, group: Battle, note: "A whirlpool holds the raiders while the guns load."}
+- {title: "Guns in the storm", file: clips/now-storm, clip: true, date: 2026-12-24, group: Battle, note: "Lanterns light in heavy rain."}
+- {title: "Tidewyrm on the hunt", file: clips/now-tidewyrm, clip: true, date: 2026-12-24, group: Monsters, note: "It circles, then lunges down a lane."}
+- {title: "Do not follow the light", file: clips/now-lantern, clip: true, date: 2026-12-24, group: Monsters, note: "It rises and drinks the sea."}
+- {title: "Umibozu parts the sea", file: clips/now-umibozu, clip: true, date: 2026-12-24, group: Monsters, note: "Two great waves with a gap between them."}
+- {title: "The Reefback wakes", file: clips/now-reefback, clip: true, date: 2026-12-24, group: Monsters, note: "The coral on its shell can be shot off."}
+- {title: "The Corpse Whale", file: clips/now-corpsewhale, clip: true, date: 2026-12-24, group: Monsters, note: "The boss of the Frozen Sea."}
+- {title: "A shadow under the hull", file: clips/now-shark, clip: true, date: 2026-12-24, group: Monsters, note: "It circles as a shadow before it leaps."}
+- {title: "The Warden stands guard", file: clips/now-warden, clip: true, date: 2026-12-24, group: Ships, note: "The heavy flagship that bars the harbor."}
+- {title: "The Tide Caller", file: clips/now-tidecaller, clip: true, date: 2026-12-24, group: Ships, note: "It sends a wave down a blue lane."}
+- {title: "The Raid Leader", file: clips/now-raidleader, clip: true, date: 2026-12-24, group: Ships}
+- {title: "A mixed fleet", file: clips/now-mixed, clip: true, date: 2026-12-24, group: Battle, note: "Raiders, a cutter and a bombard together."}
+- {title: "Powder and fire", file: clips/now-explosion, clip: true, date: 2026-12-24, group: Battle}
+- {title: "Night battle", file: clips/now-night, clip: true, date: 2026-12-24, group: Battle}
+- {title: "Battle in the ice", file: clips/now-frozen, clip: true, date: 2026-12-24, group: Battle, note: "Drifting ice gets in the way of ships and shots."}
+- {title: "Battle in the Ember Sea", file: clips/now-ember, clip: true, date: 2026-12-24, group: Battle}
+- {title: "Leaving Saltmourn", file: clips/now-leaving, clip: true, date: 2026-12-24, group: Harbor}
+- {title: "Surf on the coast", file: clips/now-surf, clip: true, date: 2026-12-24, group: Sea}
+- {title: "Caught by the kraken", file: gallery/now-fight-10, date: 2026-12-24, group: Monsters}
+- {title: "Skiffs all around", file: gallery/now-fight-02, date: 2026-12-24, group: Battle}
+- {title: "Two powder blasts", file: gallery/now-fight-04, date: 2026-12-24, group: Battle}
+- {title: "Raiders in a whirlpool", file: gallery/now-fight-05, date: 2026-12-24, group: Battle}
+- {title: "Broadside in the ice", file: gallery/now-fight-08, date: 2026-12-24, group: Battle}
+- {title: "Guns over dark water", file: gallery/now-fight-09, date: 2026-12-24, group: Battle, note: "A fight in the Ember Sea."}
+- {title: "Tidewyrm lunge", file: gallery/now-fight-12, date: 2026-12-24, group: Monsters}
+- {title: "Megalodon alongside", file: gallery/now-fight-13, date: 2026-12-24, group: Monsters}
+- {title: "Storm", file: gallery/now-storm, date: 2026-12-24, group: Sea}
+- {title: "Night", file: gallery/now-night, date: 2026-12-24, group: Sea}
+- {title: "Breezy sea", file: gallery/now-breeze, date: 2026-12-24, group: Sea}
+- {title: "Frigate at Saltmourn", file: gallery/now-quay, date: 2026-12-24, group: Harbor}
+- {title: "Saltmourn village", file: gallery/now-village, date: 2026-12-24, group: Harbor}
+- {title: "What you see when you play", file: gallery/now-fight-hud, date: 2026-12-24, group: Screens, note: "Hull at the bottom left, spells at the bottom right."}
+- {title: "Title screen", file: gallery/now-title, date: 2026-12-24, group: Screens}
+- {title: "Port of Saltmourn", file: gallery/now-port, date: 2026-12-24, group: Screens}
+- {title: "Shipyard", file: gallery/now-shipyard, date: 2026-12-24, group: Screens, note: "The hull, sails, guns and other parts can be changed."}
+- {title: "Shipyard, guns", file: gallery/now-shipyard-guns, date: 2026-12-24, group: Screens}
+- {title: "Shipyard, figurehead", file: gallery/now-shipyard-figurehead, date: 2026-12-24, group: Screens}
+- {title: "Spellbook", file: gallery/now-spellbook, date: 2026-12-24, group: Screens, note: "The spellbook has a new paper look."}
+- {title: "Level up", file: gallery/now-level-up, date: 2026-12-24, group: Screens}
+- {title: "What waits below", file: clips/lineup-monsters, clip: true, date: 2026-12-24, group: Monsters, note: "Six sea bosses, with the three ambushers underneath."}
+- {title: "Lantern and wyrm", file: clips/dusk-monsters, clip: true, date: 2026-12-24, group: Monsters, note: "The Drowned Lantern and the Tidewyrm cross at dusk."}
+- {title: "Saltmourn", file: gallery/harbor-arrival, date: 2026-12-24, group: Harbor, note: "The home harbor, seen on the way in."}
+- {title: "Two ships in the last light", file: clips/dusk-ships, clip: true, date: 2026-12-24, group: Ships, note: "The swift raider and the broadside frigate."}
+- {title: "The Warden answers", file: gallery/warden-volley, date: 2026-12-24, group: Battle, note: "A full side from the ship that bars the harbor."}
+- {title: "Caught in a swarm", file: gallery/fight-swarm, date: 2026-12-24, group: Battle, note: "Four kinds of skiff, all at once."}
+- {title: "Sea life", file: clips/lineup-animals, clip: true, date: 2026-12-24, group: Sea, note: "Twenty-five harmless animals. They scatter from ships and spells."}
+- {title: "Old whale and dolphins", file: clips/dusk-animals, clip: true, date: 2026-12-24, group: Sea, note: "A quiet moment between fights."}
+- {title: "The Tide Caller fires", file: gallery/tide-volley, date: 2026-12-24, group: Battle, note: "Between volleys it sends a great wave down a marked lane."}
+- {title: "Fort gate", file: gallery/fort, date: 2026-12-24, group: Harbor, note: "The old fort above the harbor."}
+- {title: "The chart house", file: gallery/harbor-chart, date: 2026-12-24, group: Harbor, note: "Where voyages are chosen."}
+- {title: "The hunter's lodge", file: gallery/harbor-lodge, date: 2026-12-24, group: Harbor, note: "Where captains practice against bosses."}
+- {title: "Harbor chapel", file: gallery/harbor-chapel, date: 2026-12-24, group: Harbor}
+- {title: "Rope and stairs", file: gallery/harbor-bridge, date: 2026-12-24, group: Harbor}
+- {title: "Four sterns", file: gallery/sterns, date: 2026-12-24, group: Ships, note: "The stern you fit is the stern you see at sea."}
+- {title: "Frigate timbers", file: gallery/frigate-timbers, date: 2026-12-24, group: Ships}
+- {title: "A skiff in a breaking wave", file: gallery/skiff-breach, date: 2026-12-24, group: Ships}
+# Older pictures
+- {title: "Quay and dry dock", file: gallery/harbor-quay, date: 2026-12-24, group: Harbor, archive: true}
+- {title: "Out of the harbor", file: gallery/sailing-strait, date: 2026-12-24, group: Screens, note: "The start of the Shallow Strait.", archive: true}
+- {title: "Title screen", file: gallery/menu-start, date: 2026-12-24, group: Screens, note: "The first menu under the new name.", archive: true}
+- {title: "Port of Saltmourn", file: gallery/port, date: 2026-12-24, group: Screens, note: "Pick a voyage, fit the ship, set sail.", archive: true}
+- {title: "Shipyard, guns", file: gallery/shipyard-guns, date: 2026-12-24, group: Screens, note: "Every part changes how the ship handles.", archive: true}
+- {title: "Shipyard, figurehead", file: gallery/shipyard-figurehead, date: 2026-12-24, group: Screens, archive: true}
+- {title: "Spellbook", file: gallery/spellbook, date: 2026-12-24, group: Screens, note: "Schools of magic on the left, what you carry on the right.", archive: true}
+- {title: "Hunter's journal", file: gallery/journal-page, date: 2026-12-24, group: Screens, archive: true}
+- {title: "Level up", file: gallery/upgrade, date: 2026-12-24, group: Screens, note: "One of three, or throw one overboard.", archive: true}
+- {title: "Breezy sea", file: gallery/sea-breezy, date: 2026-12-24, group: Sea, archive: true}
+- {title: "Storm", file: gallery/sea-storm, date: 2026-12-24, group: Sea, archive: true}
+- {title: "Night", file: gallery/sea-night, date: 2026-12-24, group: Sea, note: "Lanterns light when it gets dark.", archive: true}
+- {title: "Megalodon below", file: gallery/shark-near, date: 2026-12-24, group: Monsters, note: "It circles before it leaps.", archive: true}
+- {title: "Foes in the ice", file: clips/frozen-foes, clip: true, date: 2026-12-23, group: Battle, note: "The Frozen Sea has its own creatures and its own boss.", archive: true}
+- {title: "The Frozen Sea", file: clips/frozen-sea, clip: true, date: 2026-12-23, group: Sea, archive: true}
+- {title: "A shadow under the hull", file: clips/shark-attack, clip: true, date: 2026-12-23, group: Monsters, archive: true}
+- {title: "Wave to shore", file: clips/wave-to-shore, clip: true, date: 2026-12-23, group: Sea, note: "Before, then after: a rogue wave now breaks against land.", archive: true}
+- {title: "A whirlpool that draws waves", file: clips/whirlpool-waves, clip: true, date: 2026-12-23, group: Sea, note: "Before, then after.", archive: true}
+- {title: "Surf", file: clips/surf, clip: true, date: 2026-12-23, group: Sea, archive: true}
+- {title: "Cinder swifts", file: clips/swifts, clip: true, date: 2026-12-23, group: Sea, note: "Birds of the Ember Sea.", archive: true}
+- {title: "Ice takes the color of its sea", file: clips/ice-ember, clip: true, date: 2026-12-23, group: Sea, archive: true}
+- {title: "Harbor, second pass", file: archive/harbor-pass2-four-places, date: 2026-12-23, group: Harbor, archive: true}
+- {title: "Chart house under the old name", file: archive/chart-house-voyages-cargo, date: 2026-12-23, group: Screens, archive: true}
+- {title: "Dry dock with a block ship", file: archive/dry-dock-no-interface, date: 2026-12-23, group: Harbor, archive: true}
+- {title: "Menu idea: something in the fog", file: archive/main-menu-fog-1080p, date: 2026-12-23, group: Screens, archive: true, note: "Dropped, because the game never looks from this angle."}
+- {title: "Menu that follows a ship", file: clips/menu-voyage, clip: true, date: 2026-12-23, group: Screens, archive: true}
+- {title: "First look at the Frozen Sea", file: archive/frozen-sea, date: 2026-12-23, group: Sea, archive: true}
+- {title: "Spells in every sea", file: archive/spells-after, date: 2026-12-23, group: Battle, archive: true, note: "Magic drawn from the sea takes its color."}
+- {title: "Skiffs that keep up", file: archive/skiffs-hold-at-the-edge, date: 2026-12-23, group: Battle, archive: true}
+- {title: "A leader's prize", file: archive/leaders-prize, date: 2026-12-23, group: Screens, archive: true}
+- {title: "Every ship part", file: archive/21-every-part, date: 2026-12-22, group: Ships, archive: true, note: "The first set of swappable parts."}
+- {title: "Bigger land", file: archive/landmass-from-above, date: 2026-12-22, group: Sea, archive: true, note: "Different coastlines for each sea."}
+- {title: "Ice that lasts", file: clips/ice-interactions, clip: true, date: 2026-12-22, group: Sea, archive: true}
+- {title: "First shipyard", file: archive/05-built-2, date: 2026-12-21, group: Screens, archive: true}
+- {title: "Port with a chart", file: archive/08-port-built, date: 2026-12-21, group: Screens, archive: true}
+- {title: "Swarm from three sides", file: archive/swarm-from-three-sides, date: 2026-12-21, group: Battle, archive: true}
+- {title: "Aiming marks become light on the water", file: archive/marks-in-the-water, date: 2026-12-21, group: Battle, archive: true}
+- {title: "Boiling water", file: clips/boiling-water, clip: true, date: 2026-12-21, group: Sea, archive: true}
+- {title: "Bright coral reef", file: clips/seas-coral, clip: true, date: 2026-12-19, group: Sea, archive: true, note: "Too cheerful for dark fantasy, so it was cut."}
+- {title: "Ghosts of the Drowned City", file: clips/drowned-ghosts, clip: true, date: 2026-12-19, group: Monsters, archive: true}
+- {title: "Villages on islands", file: archive/inhabited-islands, date: 2026-12-19, group: Sea, archive: true}
+- {title: "First islands", file: archive/islands, date: 2026-12-19, group: Sea, archive: true}
+- {title: "Fog banks", file: clips/fog, clip: true, date: 2026-12-19, group: Sea, archive: true}
+- {title: "Lanterns in fog", file: archive/foggy-22, date: 2026-12-19, group: Sea, archive: true}
+- {title: "Lighting trials", file: archive/lighting-new, date: 2026-12-19, group: Sea, archive: true}
+- {title: "Wake foam", file: clips/wake-foam, clip: true, date: 2026-12-19, group: Sea, archive: true}
+- {title: "The kraken rises", file: clips/kraken-rises, clip: true, date: 2026-12-18, group: Monsters, archive: true}
+- {title: "Kraken's maelstrom", file: clips/kraken-maelstrom, clip: true, date: 2026-12-18, group: Monsters, archive: true}
+- {title: "First Tidewyrm", file: clips/tidewyrm, clip: true, date: 2026-12-18, group: Monsters, archive: true}
+- {title: "First Umibozu", file: clips/umibozu, clip: true, date: 2026-12-18, group: Monsters, archive: true}
+- {title: "Three ships to choose from", file: clips/three-ships, clip: true, date: 2026-12-18, group: Ships, archive: true}
+- {title: "Ship choice", file: archive/ship-choice, date: 2026-12-18, group: Screens, archive: true, note: "Replaced by the shipyard three days later."}
+- {title: "Tempest and firestorm", file: clips/evolutions, clip: true, date: 2026-12-18, group: Battle, archive: true, note: "The first spell evolutions."}
+- {title: "Summons", file: clips/summons, clip: true, date: 2026-12-18, group: Battle, archive: true}
+- {title: "Splinters and debris", file: clips/battle-debris, clip: true, date: 2026-12-18, group: Battle, archive: true}
+- {title: "Ships that sink like ships", file: clips/sinking-ships, clip: true, date: 2026-12-18, group: Battle, archive: true}
+- {title: "Too much wake", file: archive/herd, date: 2026-12-18, group: Sea, archive: true, note: "Eighteen skiffs, each leaving a wake as big as a warship's."}
+- {title: "First main menu", file: archive/main-menu, date: 2026-12-18, group: Screens, archive: true}
+- {title: "First port", file: archive/port, date: 2026-12-18, group: Screens, archive: true}
+- {title: "Ragdoll skiffs", file: clips/meteor-skiffs, clip: true, date: 2026-12-17, group: Battle, archive: true}
+- {title: "Cyclone tosses skiffs", file: clips/cyclone-skiffs, clip: true, date: 2026-12-17, group: Battle, archive: true}
+- {title: "Building a cyclone", file: clips/cyclone-side, clip: true, date: 2026-12-17, group: Battle, archive: true}
+- {title: "First four abilities", file: archive/abilities, date: 2026-12-17, group: Battle, archive: true}
+- {title: "First whirlpool", file: archive/p-2-0, date: 2026-12-17, group: Sea, archive: true}
+- {title: "First rogue wave", file: archive/rogue-wave, date: 2026-12-17, group: Sea, archive: true}
+- {title: "The cutter charges", file: archive/cutter-charge, date: 2026-12-17, group: Battle, archive: true}
+- {title: "Three enemies at once", file: archive/three-enemies, date: 2026-12-17, group: Battle, archive: true}
+- {title: "Better water", file: archive/sea-v5-duel, date: 2026-12-16, group: Sea, archive: true}
+- {title: "First duel", file: archive/h-warning, date: 2026-12-16, group: Battle, archive: true}
+- {title: "First water", file: archive/water-breezy, date: 2026-12-16, group: Sea, archive: true}
+- {title: "Day one", file: archive/c-turn, date: 2026-12-16, group: Ships, archive: true, note: "One block ship, some buoys and a flat sea."}

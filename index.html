@@ -1,0 +1,48 @@
+---
+layout: default
+---
+{%- assign post = site.posts.first -%}
+{%- assign now = site.data.roadmap.stages | where: "state", "now" -%}
+{%- assign fresh = site.data.gallery | where_exp: "s", "s.archive != true" -%}
+{%- assign b = site.data.build -%}
+<section class="hero">
+<img class="scene" src="{{ '/assets/art/deep.webp' | relative_url }}" alt="Painting of a kraken pulling a ship under while one huge eye watches" width="1656" height="930" fetchpriority="high">
+<div class="fog" aria-hidden="true"></div>
+<div class="wrap">
+<h1><img src="{{ '/assets/wordmark.webp' | relative_url }}" alt="TideWrought" width="1484" height="210"></h1>
+<p>A dark fantasy naval game of broadsides, storm magic and the things that live under the water.</p>
+<p class="acts"><a class="btn" href="#fresh">See the game</a><a class="btn line" href="{{ '/codex/' | relative_url }}">Meet the monsters</a></p>
+</div>
+</section>
+<section class="glance wrap" aria-label="At a glance">
+<a href="{{ post.url | relative_url }}"><small>Latest entry</small><h2>{{ post.title }}</h2><p>{{ post.lead }}</p><span class="go">Read the journal</span></a>
+<a href="{{ '/roadmap/' | relative_url }}"><small>Progress</small><h2>On the way to a playable alpha</h2><p>In progress now: {% for s in now %}{{ s.name | downcase }}{% unless forloop.last %}, {% endunless %}{% endfor %}. Everything you see will keep changing.</p><span class="go">See the roadmap</span></a>
+{% if b.available %}<a href="{{ b.url }}"><small>Play</small><h2>{{ b.name }}</h2><p>{{ b.date | date: "%B %-d" }}, {{ b.size }}. Needs {{ b.system }}.</p><span class="go">Download</span></a>
+{% else %}<div><small>Play</small><h2>No public build yet</h2><p>{{ b.note }}</p></div>{% endif %}
+</section>
+<section class="wrap" id="fresh">
+<div class="title"><h2>New from the game</h2><a href="{{ '/gallery/' | relative_url }}">Full gallery</a></div>
+<p class="intro note">Every ship here is a work in progress. The models still need cleaning up and will change.</p>
+{% assign six = fresh | slice: 0, 6 %}{% include shots.html items=six big=true %}
+</section>
+<section class="sea"><div class="wrap">
+<div class="title"><h2>What hunts you</h2><a href="{{ '/codex/' | relative_url }}">Open the codex</a></div>
+{%- assign foes = site.data.codex.bosses | concat: site.data.codex.captains %}
+<div class="hunt">
+<div class="panels">
+{%- for f in foes %}{% unless f.wip %}<div class="panel" id="hunt-{{ f.id }}"{% if f.id != 'kraken' %} hidden{% endif %}>{% include pic.html file=f.clip alt=f.name clip=true %}<div><h3>{{ f.name }}</h3>{% if f.omen %}<p class="omen">“{{ f.omen }}”</p>{% endif %}<p>{{ f.text }}</p></div></div>{% endunless %}{% endfor -%}
+</div>
+<div class="pick" role="group" aria-label="Choose a foe">
+{%- for f in foes %}{% unless f.wip %}<button type="button" data-hunt="{{ f.id }}" aria-pressed="{% if f.id == 'kraken' %}true{% else %}false{% endif %}"><img src="{{ '/assets/media/' | append: f.img | append: '.webp' | relative_url }}" alt="" loading="lazy"><span>{{ f.name | remove_first: 'The ' }}</span></button>{% endunless %}{% endfor -%}
+</div></div>
+</div></section>
+<section class="map"><div class="wrap">
+<div class="title"><h2>The course ahead</h2><a href="{{ '/roadmap/' | relative_url }}">Full roadmap</a></div>
+{% include course.html %}
+<h3 class="sub">Next to be done</h3>
+<ul class="todo">{% for t in site.data.roadmap.todo limit:4 %}<li><b>{{ t.title }}</b><span>{{ t.text }}</span></li>{% endfor %}</ul>
+</div></section>
+<section class="wrap">
+<div class="title"><h2>Then and now</h2><a href="{{ '/compare/' | relative_url }}">More comparisons</a></div>
+{% assign newest = site.data.compare | first %}{% include pair.html pair=newest %}
+</section>

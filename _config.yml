@@ -1,0 +1,19 @@
+title: TideWrought
+tagline: Development log
+description: Follow the making of TideWrought, a dark fantasy naval action roguelite. New pictures, builds, the roadmap and a journal.
+# Change these two if the repository gets another name or owner.
+url: "https://bruskie.github.io"
+baseurl: "/tidewrought"
+permalink: /journal/:title/
+timezone: America/Chicago
+markdown: kramdown
+image: /assets/share.jpg
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post, image: /assets/share.jpg}
+  - scope: {path: ""}
+    values: {image: /assets/share.jpg}
+exclude: [README.md, tools, Gemfile, Gemfile.lock, vendor]

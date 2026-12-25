@@ -1,0 +1,9 @@
+<div class="shots{% if include.big %} big{% endif %}"{% if include.start %} data-first="{{ include.start }}"{% endif %}>
+{%- for s in include.items %}
+<button class="shot" type="button" data-group="{{ s.group }}" data-full="{{ '/assets/media/' | append: s.file | relative_url }}" data-clip="{% if s.clip %}1{% endif %}" data-title="{{ s.title | escape }}" data-note="{{ s.note | escape }}" data-date="{{ s.date | date: '%B %-d, %Y' }}">
+{% include pic.html file=s.file alt=s.title clip=s.clip %}
+{% if s.group == "Ships" %}<span class="wiptag">Work in progress</span>{% endif %}
+<span class="cap"><b>{{ s.title }}</b><time>{{ s.date | date: '%b %-d' }}</time></span>
+</button>
+{%- endfor %}
+</div>

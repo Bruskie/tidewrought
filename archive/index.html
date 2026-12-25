@@ -1,0 +1,11 @@
+---
+layout: page
+title: Archive
+art: abyss
+lead: How the game used to look, day by day, back to the first block ship on a flat sea.
+---
+{% assign old = site.data.gallery | where: "archive", true %}
+{% assign days = old | group_by: "date" %}
+<div class="wrap days">
+{% for d in days %}<section><h2><time>{{ d.name | date: "%B %-d" }}</time></h2>{% include shots.html items=d.items %}</section>
+{% endfor %}</div>

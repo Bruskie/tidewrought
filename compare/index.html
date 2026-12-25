@@ -1,0 +1,9 @@
+---
+layout: page
+title: Then and now
+art: wave
+lead: The same places and ships, before and after. The newer ship models are works in progress too. Drag the line across a picture to compare.
+---
+<div class="wrap pairs">
+{% for p in site.data.compare %}{% include pair.html pair=p %}{% endfor %}
+</div>

@@ -1,0 +1,1 @@
+{% case include.s.state %}{% when 'done' %}Done{% when 'now' %}In progress{% else %}{% if include.s.goal %}Our goal{% else %}Later{% endif %}{% endcase %}

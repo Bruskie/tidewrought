@@ -1,0 +1,13 @@
+---
+layout: page
+title: Roadmap
+art: chart
+lead: From the first block ship to release. There are no dates, because each stage takes as long as it needs.
+---
+<div class="wrap logs">
+<p class="aim">{{ site.data.roadmap.aim }}</p>
+<ol>
+{% for s in site.data.roadmap.stages %}<li id="{{ s.name | slugify }}" class="{{ s.state }}{% if s.goal %} goal{% endif %}"><img src="{{ '/assets/art/stages/' | append: s.art | append: '.webp' | relative_url }}" alt="" width="240" height="240"><div><small>{% include state.html s=s %}</small><h2>{{ s.name }}</h2><p>{{ s.text }}</p>{% if s.items.size > 0 %}<ul>{% for i in s.items %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}</div></li>
+{% endfor %}</ol></div>
+<section class="sea"><div class="wrap"><div class="title"><h2>Next to be done</h2></div>
+<ul class="todo">{% for t in site.data.roadmap.todo %}<li><b>{{ t.title }}</b><span>{{ t.text }}</span></li>{% endfor %}</ul></div></section>

@@ -1,0 +1,9 @@
+# The build box on the front page.
+# When a build is public: set available to true and paste its link into url.
+available: false
+url: ""
+name: Windows test build
+date: 2026-12-24
+size: 286 MB
+system: Windows 10 or 11, 64-bit
+note: It is still short of alpha, so only a few testers have it. When a public build is ready, the download will be here.

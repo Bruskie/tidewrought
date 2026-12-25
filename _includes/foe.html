@@ -1,0 +1,7 @@
+{%- assign s = include.foe -%}
+<article class="foe" id="{{ s.id }}">
+<img class="paint" src="{{ '/assets/media/' | append: s.img | append: '.webp' | relative_url }}" alt="{{ s.name }}" loading="lazy">
+<span class="wiptag">Work in progress</span>
+<div><h3>{{ s.name }}</h3>{% if s.omen %}<p class="omen">“{{ s.omen }}”</p>{% endif %}<p>{{ s.text }}</p>
+{%- if s.clip %}<button class="watch" type="button" data-full="{{ '/assets/media/' | append: s.clip | relative_url }}" data-clip="1" data-title="{{ s.name }}" data-note="A staged fight in the current game." data-date="{{ site.data.codex.filmed | date: '%B %-d, %Y' }}"><img src="{{ '/assets/media/' | append: s.clip | append: '.webp' | relative_url }}" alt="" loading="lazy"><span>Watch the fight</span></button>{% endif %}</div>
+</article>

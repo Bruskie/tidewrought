@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#04090d">
+<link rel="icon" href="{{ '/assets/tide-mark.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/FellSC.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% seo %}
+{% feed_meta %}
+</head>
+<body{% if page.url == '/' %} class="home"{% endif %}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/wordmark.webp' | relative_url }}" alt="TideWrought" width="1484" height="210"></a>
+<nav aria-label="Main">
+{%- for n in site.data.nav %}<a href="{{ n.url | relative_url }}"{% if page.url contains n.url %} aria-current="page"{% endif %}>{{ n.title }}</a>{% endfor -%}
+</nav>
+</div></header>
+<main id="main">
+{{ content }}
+</main>
+<footer>
+<div class="wrap foot">
+<p>TideWrought is a dark fantasy naval game for PC, on its way to a playable alpha. Every ship on this site is a work in progress and its model still needs cleaning up. Monsters and all other art will change too.</p>
+<p class="links"><a href="{{ '/journal/' | relative_url }}">Journal</a><a href="{{ '/roadmap/' | relative_url }}">Roadmap</a><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a><a href="{{ '/credits/' | relative_url }}">Credits</a></p>
+</div>
+</footer>
+<dialog id="box" aria-label="Picture">
+<div class="stage"></div>
+<div class="line"><p></p><span><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-go="0">Close</button></span></div>
+</dialog>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

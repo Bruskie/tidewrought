@@ -1,0 +1,9 @@
+---
+layout: page
+title: Journal
+art: saltmourn
+lead: What changed in the game, with pictures, about once a week.
+---
+<div class="wrap entries">
+{% for p in site.posts %}<a href="{{ p.url | relative_url }}">{% if p.cover %}{% include pic.html file=p.cover alt=p.title clip=p.cover_clip %}{% endif %}<div><small>{{ p.date | date: "%B %-d, %Y" }}</small><h2>{{ p.title }}</h2><p>{{ p.lead }}</p><span class="go">Read the entry</span></div></a>
+{% endfor %}</div>

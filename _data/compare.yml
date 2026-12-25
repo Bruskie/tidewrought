@@ -1,0 +1,14 @@
+# Newest first. Add a pair after a big update.
+#   same: true  when both pictures are taken from the same camera (gives a slider)
+#   same: false shows them next to each other
+- {title: The Raid Leader, same: true, before: compare/raid-leader-close-before, after: compare/raid-leader-close-after, was: The old model, now: "The new model, in progress", text: "Raiders now follow a ship that looks worth following."}
+- {title: The dry dock, same: true, before: compare/dock-before, after: compare/dock-after, was: December 23, now: December 24, text: "The first real frigate takes the berth."}
+- {title: The Tide Caller, same: true, before: compare/tide-caller-before, after: compare/tide-caller-after, was: The old model, now: "The new model, in progress", text: "Third from the left. A curled prow and wave-marked sails."}
+- {title: The shipyard, same: true, before: compare/yard-before, after: compare/yard-after, was: December 23, now: December 24, text: "Same screen, a ship worth building."}
+- {title: The Ship Graveyard, same: true, before: compare/graveyard-before, after: compare/graveyard-after, was: Until December 23, now: December 23, text: "It began as the Blood Reef. Grey mist and dead ships suited the game better than red."}
+- {title: Leviathan's Grave, same: true, before: compare/grave-before, after: compare/grave-after, was: Until December 23, now: December 23, text: "Oily, bile-colored water between the bones."}
+- {title: The Ember Sea, same: true, before: compare/ember-before, after: compare/ember-after, was: Until December 23, now: December 23, text: "Charcoal water and ash. The orange stays near the lava."}
+- {title: A fight at sea, same: false, before: archive/h-warning, after: gallery/now-fight-hud, was: December 16, now: December 24, text: "The very first duel, and a fight eight days later."}
+- {title: The water, same: false, before: archive/water-breezy, after: gallery/now-breeze, was: December 16, now: December 24, text: "The first waves and the sea as it looks now."}
+- {title: The port, same: false, before: archive/port, after: gallery/now-port, was: December 18, now: December 24, text: "A list of buttons became a harbor."}
+- {title: The title screen, same: false, before: archive/main-menu, after: gallery/now-title, was: December 18, now: December 24, text: "A new name, a new menu, a live coast behind it."}

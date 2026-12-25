@@ -1,0 +1,7 @@
+{%- comment -%} file, alt, clip, eager {%- endcomment -%}
+{%- assign base = '/assets/media/' | append: include.file -%}
+{%- if include.clip -%}
+<video class="loop" muted loop playsinline preload="none" poster="{{ base | append: '.webp' | relative_url }}" data-src="{{ base | append: '.mp4' | relative_url }}" aria-label="{{ include.alt | escape }}"></video>
+{%- else -%}
+<img src="{{ base | append: '.webp' | relative_url }}" alt="{{ include.alt | escape }}" {% unless include.eager %}loading="lazy" {% endunless %}decoding="async">
+{%- endif -%}
