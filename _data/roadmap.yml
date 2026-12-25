@@ -26,7 +26,7 @@ stages:
     state: now
     art: ships
     text: The old block ships are being swapped for real ones. Better models and textures for the rest of the world come next.
-    items: ["Your ships and most enemies have first new models", "All of them still need cleaning up", "Some boss ships are still to be built", "Islands, forts, wrecks and reefs after that"]
+    items: ["Your ship and most enemies have first new models", "All of them still need cleaning up", "Some boss ships are still to be built", "Islands, forts, wrecks and reefs after that"]
   - name: Smoother seas
     state: now
     art: smooth

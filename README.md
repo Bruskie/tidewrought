@@ -11,6 +11,7 @@ GitHub rebuilds the site after every push to `main`.
 | Gallery | Add a line at the top of `_data/gallery.yml` |
 | Archive | Add `archive: true` to an old gallery line. It moves over by itself |
 | Before and after | Add a line at the top of `_data/compare.yml` |
+| Shipyard | `_data/shipyard.yml`, pictures in `assets/media/yard` |
 | Codex | `_data/codex.yml` |
 | Roadmap and to-do list | `_data/roadmap.yml` |
 | Build on the home page | `_data/build.yml`. Set `available: true` and the link |

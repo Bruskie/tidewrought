@@ -87,6 +87,23 @@
     });
   }));
 
+  // The shipyard: one picture for each hull and paint.
+  document.querySelectorAll('.yard').forEach(yard => {
+    const berth = yard.querySelector('.berth');
+    const pick = name => yard.querySelector(`[name=${name}]:checked`);
+    yard.addEventListener('change', () => {
+      const hull = pick('hull'), paint = pick('paint');
+      const next = new Image();
+      yard.next = next;
+      next.onload = () => {
+        if (yard.next !== next) return;
+        berth.src = next.src;
+        berth.alt = [hull, paint].map(x => x.closest('label').querySelector('b').textContent).join(', ');
+      };
+      next.src = `${yard.dataset.path}${hull.value}_${paint.value}.webp`;
+    });
+  });
+
   // The header turns solid once the page moves.
   const top = document.querySelector('.top');
   const solid = () => top.classList.toggle('solid', scrollY > 30);

@@ -5,7 +5,7 @@ art: abyss
 lead: The ships you sail, everything that wants to sink them, and the seas they share. All of the art is a work in progress.
 ---
 {% assign c = site.data.codex %}
-<nav class="wrap chips jump" aria-label="Codex chapters"><a href="#monsters">Monsters</a><a href="#captains">Captains</a><a href="#your-ships">Your ships</a><a href="#enemy-fleet">Enemy fleet</a><a href="#seas">Seas</a><a href="#spells">Spells</a><a href="#wildlife">Wildlife</a></nav>
+<nav class="wrap chips jump" aria-label="Codex chapters"><a href="#monsters">Monsters</a><a href="#captains">Captains</a><a href="#your-ship">Your ship</a><a href="#enemy-fleet">Enemy fleet</a><a href="#seas">Seas</a><a href="#spells">Spells</a><a href="#wildlife">Wildlife</a></nav>
 <section class="wrap" id="monsters"><div class="title"><h2>Monsters</h2></div><p class="intro">You get one warning before each of them. It is written under the name. These are the current models from the game, and they will be updated as they improve.</p><div class="foes two">
 {% for s in c.bosses %}{% include foe.html foe=s %}{% endfor %}
 </div><h3 class="sub">Ambushers</h3><p class="intro">These give no warning at all.</p><div class="foes">
@@ -16,9 +16,9 @@ lead: The ships you sail, everything that wants to sink them, and the seas they 
 </div><h3 class="sub">Ships still being built</h3><ul class="todo five">
 {% for s in c.captains %}{% if s.wip %}<li id="{{ s.id }}"><b>{{ s.name }}</b><span>{{ s.text }}</span></li>{% endif %}{% endfor %}
 </ul></div></section>
-<section class="wrap" id="your-ships"><div class="title"><h2>Your ships</h2></div><p class="intro note">Work in progress. These models still need cleaning up and will change.</p><div class="cards three ships">
-{% for s in c.player %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<span class="wiptag">Work in progress</span><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p><p class="trait"><b>{{ s.trait }}</b> {{ s.trait_text }}</p></div></article>{% endfor %}
-</div></section>
+<section class="wrap" id="your-ship"><div class="title"><h2>Your ship</h2><a href="{{ '/shipyard/' | relative_url }}">Open the shipyard</a></div><p class="intro">There are no ship types to choose from. You build your own ship from a hull, sails, guns and fittings, and paint it how you like.</p>
+<a class="wide" href="{{ '/shipyard/' | relative_url }}">{% include pic.html file="yard/dressed_frigate_bow" alt="A customized ship in the dry dock" %}<span class="wiptag">Work in progress</span></a>
+</section>
 <section class="wrap" id="enemy-fleet"><div class="title"><h2>Enemy fleet</h2></div><p class="intro note">Work in progress. These models still need cleaning up and will change.</p><div class="cards fleet four">
 {% for s in c.fleet %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<span class="wiptag">Work in progress</span><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
 </div></section>

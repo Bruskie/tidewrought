@@ -1,0 +1,22 @@
+# The shipyard page. Pictures: assets/media/yard. Update names and pictures here as the shipyard grows.
+hulls:
+  - {id: frigate, name: Frigate hull, text: "Sturdy and even-handed, with room for the most guns."}
+  - {id: raider, name: Raider hull, text: "Small, quick and fragile. Its guns load faster the faster you sail."}
+  - {id: warship, name: Warship hull, text: "Long, heavy and slow. Few guns, but it makes spells stronger."}
+paints:
+  - {id: original, name: Original, colors: ["#6b4a2c", "#e3d8bd", "#2f6f78"]}
+  - {id: revenant, name: Revenant, colors: ["#132e38", "#222137", "#70f1ca"]}
+  - {id: bloodtide, name: Blood tide, colors: ["#551b22", "#8a222c", "#ffe0a0"]}
+  - {id: abyss, name: Abyss, colors: ["#123648", "#162a46", "#ead191"]}
+  - {id: violet, name: Violet storm, colors: ["#2b1f3d", "#3a2a52", "#e6c7ff"]}
+  - {id: ember, name: Embers, colors: ["#1b1b1e", "#2a2a2c", "#ff9a4d"]}
+cloth:
+  - {title: Patterns, set: pattern, text: "Each one can be turned to any angle and dyed any color.", items: [Plain, Stripes, Twin bands, Chevrons, Diamonds]}
+  - {title: Wear and tear, set: condition, text: "New sails, or sails with a story.", items: [Intact, Weathered, Patched, Torn]}
+emblems: [Swift, Compass, Lightning, Crescent, Trident, "Death's head", Eclipsed sun]
+parts:
+  - {title: Figureheads, items: {iron_ram: Iron ram, sea_serpent: The serpent, siren: The siren, wreckers_lamp: "Wrecker's lamp"}}
+  - {title: Sterns, items: {plain_stern: "Shipwright's stern", low_stern: Open stern, captains_cabin: "Captain's cabin", high_castle: High castle}}
+  - {title: Sails, items: {plain_canvas: Plain canvas, lateen_rig: Lateen rig, storm_canvas: Storm canvas, witch_silk: Witch silk}}
+  - {title: Mastheads, items: {red_pennant: Red pennant, black_flag: Black flag, crows_nest: "Crow's nest", storm_glass: Storm glass}}
+  - {title: Sides, items: {iron_spikes: Iron spikes, long_oars: Long oars, outriggers: Outriggers}}

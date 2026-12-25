@@ -1,9 +1,5 @@
 # Day the current boss clips were filmed
 filmed: 2026-12-24
-player:
-  - {id: frigate, name: Broadside frigate, img: codex/frigate, text: "Sturdy and even-handed, with the most guns. Lay your side to them and hold it there.", trait: Witch-fire powder, trait_text: "Every third volley is charged. It hits 50% harder and bursts the sea under its target."}
-  - {id: raider, name: Swift raider, img: codex/raider, text: "Small, quick and fragile. Stay on the move and strike from where they are not looking.", trait: Running guns, trait_text: "Your guns load faster the faster you sail, up to 40% at full speed."}
-  - {id: warship, name: Arcane warship, img: codex/warship, text: "Large, slow and tough, built around its spells. Few guns, but magic loads them.", trait: Rune-cut hull, trait_text: "Your spells are 25% stronger, and casting one loads all your guns."}
 fleet:
   - {id: enemy-raider, name: Raider, img: codex/raider-sea, text: "The common enemy. Closes in, circles at gun range and fires its broadside."}
   - {id: cutter, name: Cutter, img: codex/cutter-sea, text: "Fast and fragile. Lines up, then charges with its iron ram. Step aside and fire as it runs past."}

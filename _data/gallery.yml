@@ -6,6 +6,7 @@
 - {title: "Trading broadsides", file: clips/now-duel, clip: true, date: 2026-12-24, group: Battle, note: "Raiders on both sides, and guns on both sides to answer."}
 - {title: "The kraken rises", file: clips/now-kraken, clip: true, date: 2026-12-24, group: Monsters, note: "Its arms come down along the marked lanes."}
 - {title: "Skiffs close in", file: clips/now-swarm, clip: true, date: 2026-12-24, group: Battle, note: "Small boats close in from every side."}
+- {title: "One ship, many colors", file: yard/clip_orbit, clip: true, date: 2026-12-24, group: Shipyard, note: "The same frigate hull in six different finishes."}
 - {title: "Held by a whirlpool", file: clips/now-spells, clip: true, date: 2026-12-24, group: Battle, note: "A whirlpool holds the raiders while the guns load."}
 - {title: "Guns in the storm", file: clips/now-storm, clip: true, date: 2026-12-24, group: Battle, note: "Lanterns light in heavy rain."}
 - {title: "Tidewyrm on the hunt", file: clips/now-tidewyrm, clip: true, date: 2026-12-24, group: Monsters, note: "It circles, then lunges down a lane."}
@@ -40,15 +41,18 @@
 - {title: "What you see when you play", file: gallery/now-fight-hud, date: 2026-12-24, group: Screens, note: "Hull at the bottom left, spells at the bottom right."}
 - {title: "Title screen", file: gallery/now-title, date: 2026-12-24, group: Screens}
 - {title: "Port of Saltmourn", file: gallery/now-port, date: 2026-12-24, group: Screens}
-- {title: "Shipyard", file: gallery/now-shipyard, date: 2026-12-24, group: Screens, note: "The hull, sails, guns and other parts can be changed."}
-- {title: "Shipyard, guns", file: gallery/now-shipyard-guns, date: 2026-12-24, group: Screens}
-- {title: "Shipyard, figurehead", file: gallery/now-shipyard-figurehead, date: 2026-12-24, group: Screens}
+- {title: "Paint and cloth, sails", file: yard/screen_sails, date: 2026-12-24, group: Shipyard, note: "Dye the canvas, then choose a pattern, an emblem and the wear."}
+- {title: "Paint and cloth, hull", file: yard/screen_hull, date: 2026-12-24, group: Shipyard, note: "Hull paint, rails, metal and wood."}
+- {title: "Ready-made palettes", file: yard/screen_palettes, date: 2026-12-24, group: Shipyard}
+- {title: "Shipyard", file: gallery/now-shipyard, date: 2026-12-24, group: Shipyard, note: "The hull, sails, guns and other parts can be changed."}
+- {title: "Shipyard, guns", file: gallery/now-shipyard-guns, date: 2026-12-24, group: Shipyard}
+- {title: "Shipyard, figurehead", file: gallery/now-shipyard-figurehead, date: 2026-12-24, group: Shipyard}
 - {title: "Spellbook", file: gallery/now-spellbook, date: 2026-12-24, group: Screens, note: "The spellbook has a new paper look."}
 - {title: "Level up", file: gallery/now-level-up, date: 2026-12-24, group: Screens}
 - {title: "What waits below", file: clips/lineup-monsters, clip: true, date: 2026-12-24, group: Monsters, note: "Six sea bosses, with the three ambushers underneath."}
 - {title: "Lantern and wyrm", file: clips/dusk-monsters, clip: true, date: 2026-12-24, group: Monsters, note: "The Drowned Lantern and the Tidewyrm cross at dusk."}
 - {title: "Saltmourn", file: gallery/harbor-arrival, date: 2026-12-24, group: Harbor, note: "The home harbor, seen on the way in."}
-- {title: "Two ships in the last light", file: clips/dusk-ships, clip: true, date: 2026-12-24, group: Ships, note: "The swift raider and the broadside frigate."}
+- {title: "Two ships in the last light", file: clips/dusk-ships, clip: true, date: 2026-12-24, group: Ships, note: "Two of the hulls you can build on."}
 - {title: "The Warden answers", file: gallery/warden-volley, date: 2026-12-24, group: Battle, note: "A full side from the ship that bars the harbor."}
 - {title: "Caught in a swarm", file: gallery/fight-swarm, date: 2026-12-24, group: Battle, note: "Four kinds of skiff, all at once."}
 - {title: "Sea life", file: clips/lineup-animals, clip: true, date: 2026-12-24, group: Sea, note: "Twenty-five harmless animals. They scatter from ships and spells."}
@@ -113,7 +117,7 @@
 - {title: "Kraken's maelstrom", file: clips/kraken-maelstrom, clip: true, date: 2026-12-18, group: Monsters, archive: true}
 - {title: "First Tidewyrm", file: clips/tidewyrm, clip: true, date: 2026-12-18, group: Monsters, archive: true}
 - {title: "First Umibozu", file: clips/umibozu, clip: true, date: 2026-12-18, group: Monsters, archive: true}
-- {title: "Three ships to choose from", file: clips/three-ships, clip: true, date: 2026-12-18, group: Ships, archive: true}
+- {title: "When there were three ship types", file: clips/three-ships, clip: true, date: 2026-12-18, group: Ships, archive: true}
 - {title: "Ship choice", file: archive/ship-choice, date: 2026-12-18, group: Screens, archive: true, note: "Replaced by the shipyard three days later."}
 - {title: "Tempest and firestorm", file: clips/evolutions, clip: true, date: 2026-12-18, group: Battle, archive: true, note: "The first spell evolutions."}
 - {title: "Summons", file: clips/summons, clip: true, date: 2026-12-18, group: Battle, archive: true}

@@ -36,6 +36,8 @@ layout: default
 {%- for f in foes %}{% unless f.wip %}<button type="button" data-hunt="{{ f.id }}" aria-pressed="{% if f.id == 'kraken' %}true{% else %}false{% endif %}"><img src="{{ '/assets/media/' | append: f.img | append: '.webp' | relative_url }}" alt="" loading="lazy"><span>{{ f.name | remove_first: 'The ' }}</span></button>{% endunless %}{% endfor -%}
 </div></div>
 </div></section>
+<section class="wrap build"><a href="{{ '/shipyard/' | relative_url }}">{% include pic.html file="yard/clip_orbit" alt="A ship in the dry dock changing colors" clip=true %}</a>
+<div><h2>Build your own ship</h2><p>Start from a hull, then change the sails, guns, figurehead and stern. Pick your own colors, sail patterns and emblem.</p><p class="note">The shipyard is a work in progress and keeps growing.</p><a class="btn line" href="{{ '/shipyard/' | relative_url }}">Visit the shipyard</a></div></section>
 <section class="map"><div class="wrap">
 <div class="title"><h2>The course ahead</h2><a href="{{ '/roadmap/' | relative_url }}">Full roadmap</a></div>
 {% include course.html %}
