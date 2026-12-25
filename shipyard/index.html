@@ -8,22 +8,22 @@ lead: You do not pick a ship type. You build one ship and make it yours, from th
 <section class="wrap first"><div class="title"><h2>Try a few</h2></div>
 <p class="intro note">Work in progress. The shipyard is still growing, and these models still need cleaning up.</p>
 <div class="yard" data-path="{{ '/assets/media/yard/paint_' | relative_url }}">
-<img class="berth" src="{{ '/assets/media/yard/paint_frigate_abyss.webp' | relative_url }}" alt="Frigate hull painted in Abyss" width="1600" height="900">
+<img class="berth" src="{{ '/assets/media/yard/paint_frigate_abyss.webp' | relative_url }}" alt="Frigate hull painted in Abyss" width="1200" height="900">
 <div class="slip">
 <fieldset><legend>Hull</legend>{% for h in y.hulls %}<label><input type="radio" name="hull" value="{{ h.id }}"{% if forloop.first %} checked{% endif %}><span><b>{{ h.name }}</b>{{ h.text }}</span></label>{% endfor %}</fieldset>
 <fieldset class="paints"><legend>Paint and sails</legend>{% for p in y.paints %}<label><input type="radio" name="paint" value="{{ p.id }}"{% if p.id == 'abyss' %} checked{% endif %}><span><i style="background:linear-gradient(100deg,{% for c in p.colors %}{{ c }} {{ forloop.index0 | times: 33.4 }}% {{ forloop.index | times: 33.4 }}%{% unless forloop.last %},{% endunless %}{% endfor %})"></i><b>{{ p.name }}</b></span></label>{% endfor %}</fieldset>
-<p>In the game you can mix every color yourself: hull, rails, metal, sails, borders, emblem and pattern.</p>
+<p>In the game you can also mix every color yourself, from the hull and rails to the sails and emblem.</p>
 </div></div></section>
 <section class="sea"><div class="wrap"><div class="title"><h2>Dressed for the voyage</h2></div><div class="dressed">
 {% for h in y.hulls %}{% assign f = 'yard/dressed_' | append: h.id | append: '_bow' %}{% assign g = 'yard/dressed_' | append: h.id | append: '_aft' %}<div>{% include pic.html file=f alt=h.name %}{% include pic.html file=g alt=h.name %}</div>{% endfor %}
 </div></div></section>
 <section class="wrap" id="sails"><div class="title"><h2>Sailcloth</h2></div>
 {% for c in y.cloth %}<h3 class="sub">{{ c.title }}</h3><p class="intro">{{ c.text }}</p><ul class="swatches" style="--n:{{ c.items.size }}">{% for i in c.items %}{% assign f = 'yard/' | append: c.set | append: '_' | append: forloop.index0 %}<li>{% include pic.html file=f alt=i %}<span>{{ i }}</span></li>{% endfor %}</ul>{% endfor %}
-<h3 class="sub">Emblems</h3><p class="intro">Fly one in any color of ink, or none at all.</p><ul class="swatches" style="--n:{{ y.emblems.size }}">{% for i in y.emblems %}{% assign f = forloop.index | plus: 1 | prepend: 'yard/mark_' %}<li>{% include pic.html file=f alt=i %}<span>{{ i }}</span></li>{% endfor %}</ul>
+<h3 class="sub">Emblems</h3><p class="intro">Fly one in any color of ink, or none at all.</p><ul class="swatches emblems" style="--n:{{ y.emblems.size }}">{% for i in y.emblems %}{% assign f = forloop.index | plus: 1 | prepend: 'yard/mark_' %}<li>{% include pic.html file=f alt=i %}<span>{{ i }}</span></li>{% endfor %}</ul>
 </section>
 <section class="sea" id="parts"><div class="wrap"><div class="title"><h2>Parts</h2></div><p class="intro">Guns and timbers can be swapped too. Some parts change how the ship sails and fights. Others are only there to look good.</p>
-{% for p in y.parts %}<h3 class="sub">{{ p.title }}</h3><ul class="swatches four">{% for i in p.items %}{% assign f = 'yard/part_' | append: i[0] %}{% assign t = i[1] %}<li>{% include pic.html file=f alt=t %}<span>{{ i[1] }}</span></li>{% endfor %}</ul>{% endfor %}
+{% for p in y.parts %}<h3 class="sub">{{ p.title }}</h3><ul class="swatches four {{ p.title | slugify }}">{% for i in p.items %}{% assign f = 'yard/part_' | append: i[0] %}{% assign t = i[1] %}<li>{% include pic.html file=f alt=t %}<span>{{ i[1] }}</span></li>{% endfor %}</ul>{% endfor %}
 </div></section>
 <section class="wrap"><div class="title"><h2>In the game</h2></div>
-{% assign yard = site.data.gallery | where: "group", "Shipyard" | where_exp: "s", "s.archive != true" %}{% include shots.html items=yard %}
+{% assign yard = site.data.gallery | where: "group", "Shipyard" | where_exp: "s", "s.archive != true" %}<div class="duo">{% include shots.html items=yard %}</div>
 </section>

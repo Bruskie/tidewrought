@@ -209,7 +209,7 @@ a:hover .go{color:var(--bone);border-color:currentColor}
 .five{grid-template-columns:repeat(5,1fr)}
 
 .wide{position:relative;display:block;border:1px solid var(--hair)}
-.wide img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.wide img{width:100%;aspect-ratio:2/1;object-fit:cover}
 
 /* Shipyard */
 .first{padding-top:0}
@@ -240,6 +240,13 @@ a:hover .go{color:var(--bone);border-color:currentColor}
 .build video{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--hair)}
 .build p{margin-top:1rem}
 .build .btn{margin-top:1.6rem}
+
+.berth,.dressed img,.swatches img,.wide img{filter:brightness(1.25) contrast(1.04)}
+.swatches img{object-position:44% 50%}
+.swatches.mastheads img{object-position:75% 50%}
+.swatches.sterns img{object-position:85% 50%}
+
+.duo .shots{grid-template-columns:1fr 1fr}
 
 /* Comparisons */
 .pairs{display:grid;gap:4.5rem;padding-bottom:5rem}
