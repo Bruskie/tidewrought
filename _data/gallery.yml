@@ -19,8 +19,8 @@
 - {title: "A salvo in gold", file: fleet/fire, date: 2026-12-29, group: Studio, note: "A Frigate firing on a display base in Beauty Studio."}
 - {title: "After the hit", file: fleet/mast, date: 2026-12-29, group: Studio, note: "A damaged Brig, staged in Beauty Studio."}
 - {title: "Over the rail", file: fleet/fall, clip: true, date: 2026-12-29, group: Tests, note: "Damage test on the Frigate. Watch the falling mast pull the sails into the sea."}
-- {title: "Wind scythes", file: fleet/gust, clip: true, date: 2026-12-27, group: Tests, note: "Side by side at one fifth speed. Watch the gust catch the edge of the smaller ship."}
-- {title: "Storm Call · flashes", file: fleet/bolt, clip: true, date: 2026-12-27, group: Tests, note: "Lightning flashes. A slow comparison of the old and revised bolts."}
+- {title: "Wind scythes", file: fleet/gust, clip: true, date: 2026-12-27, group: Tests, note: "Earlier hulls, side by side at one fifth speed. Watch the gust catch the edge of the smaller ship."}
+- {title: "Storm Call · flashes", file: fleet/bolt, clip: true, date: 2026-12-27, group: Tests, note: "Lightning flashes. An earlier test comparing the old and revised bolts in slow motion."}
 
 # Earlier builds
 - {title: "Shipyard", file: gallery/now-shipyard, date: 2026-12-24, group: Shipyard, note: "The hull, sails, guns and other parts can be changed.", archive: true}

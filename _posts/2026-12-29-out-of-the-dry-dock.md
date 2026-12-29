@@ -29,15 +29,21 @@ Paint can suggest an old fight. A fresh hit leaves its own mark. Boards open on 
 
 A gust used to burst over empty water when it just clipped a hull. Now three pale folds show its path and the wind wraps around the point of contact. Its reach and damage are unchanged. Lightning reaches farther into the sky, and spray fans out when a ship lands hard, followed by the sound of the wash.
 
-{% include figure.html file="fleet/gust" clip=true text="Wind scythes at one fifth speed. Compare the smaller ship on the right with the same hit on the left." %}
+{% include figure.html file="fleet/gust" clip=true text="Wind scythes at one fifth speed on earlier hulls. Compare the smaller ship on the right with the same hit on the left." %}
 
 ## What can we leave out at ninety metres?
 
-At that distance the enemy Skiff went from 10,164 triangles to 5,626. Rigging can trade chain links for simpler lines. The guns can lose detail while keeping their muzzles in place. The savings depend on distance. At 45 metres most ships actually cost a little more to draw.
+The enemy Skiff started at 10,164 triangles. The first pass brought that down to 5,626. Then we put a carved serpent on the bow. The ornament cost 218 triangles, bringing the Skiff back to **5,844**. On the Brig we had to narrow the serpent’s crown to keep a horn clear of the rigging.
+
+The guns can lose detail while keeping their muzzles in place. In a separate rigging test, interlocking chain links gave way to simpler lines. For a moment you could see both sets at once. Measuring from the same point on the ship fixed the overlap.
+
+At 45 metres five of the six hulls actually cost a little more to draw. At 120 metres all six cost less. Counting triangles tells us how much geometry the camera sees. For frame time we need the whole fleet.
 
 Windows builds can now share wave and wake calculations across ships. Aiming marks, cyclone effects and lanterns update once per drawn frame, even when the game has to catch up on several steps of steering and combat. The script version still works. Testing both routes from a fresh captain to Home Waters caught a first-launch bug in the empty crew list.
 
-In a storm replay with 21 ships, the new code took the average from **42.42 to 60 frames per second** at an internal 3440 × 1440. At 1080p the same comparison went from 59.84 to 60. In a separate stress test with 50 ships and twelve islets at 1080p, it went from 17.36 to 41.42. Those are individual runs on a 1080p, 120 Hz display with the same orders and the same ship models on both sides. We still see uneven frames and an occasional jump in movement.
+An early 21-ship test cut the average time spent on each physics step at 1080p from 6.01 to 5.49 milliseconds. It also needed more frames to catch up, and the two battles landed different hits. For the next test we used the open-deck Frigate and checked the ship, combat and ice records over 2,640 forced steps at each resolution. They matched.
+
+In the timed storm replay with 21 ships, the new code took the average from **42.42 to 60 frames per second** at an internal 3440 × 1440. At 1080p the same comparison went from 59.84 to 60. In a separate stress test with 50 ships and twelve islets at 1080p, it went from 17.36 to 41.42. Those are individual runs on a 1080p, 120 Hz display with the same orders and the same ship models on both sides. We still see uneven frames and an occasional jump in movement.
 
 One lesson from a separate experiment was to keep the lanterns. Dimming them nearly erased a ship behind a cyclone. We also tried drawing splashes on the graphics card and reusing the warning arcs. A comparison caught a missing line just one pixel wide.
 
