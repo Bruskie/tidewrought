@@ -1,13 +1,16 @@
-# Day the current boss clips were filmed
+# Day the earlier boss clips were filmed
 filmed: 2026-12-24
 fleet:
-  - {id: enemy-raider, name: Raider, img: codex/raider-sea, text: "The common enemy. Closes in, circles at gun range and fires its broadside."}
-  - {id: cutter, name: Cutter, img: codex/cutter-sea, text: "Fast and fragile. Lines up, then charges with its iron ram. Step aside and fire as it runs past."}
-  - {id: bombard, name: Bombard, img: codex/bombard-sea, text: "Keeps its distance and lobs shells where you are heading. Weak up close."}
-  - {id: skiff, name: Skiff, img: codex/skiff, text: "Comes in packs, straight at you, and wrecks itself on your hull."}
-  - {id: gun-skiff, name: Gun skiff, img: codex/gun-skiff, text: "Circles out of reach and stings with one small gun on each side."}
-  - {id: powder-skiff, name: Powder skiff, img: codex/powder-skiff, text: "Full of powder. The crew lights the fuse and jumps. Best shot while still among its friends."}
-  - {id: hook-skiff, name: Hook skiff, img: codex/hook-skiff-sea, text: "Throws a hook and drags on you until the pack catches up. Distance parts the rope."}
+  - {id: enemy-raider, name: Brig, text: "The common enemy. Closes in, circles at gun range and fires its broadside."}
+  - {id: cutter, name: Sloop, text: "Fast and fragile. Lines up, then charges with its iron ram. Step aside and fire as it runs past."}
+  - {id: bombard, name: Mortar Brig, text: "Keeps its distance and lobs shells where you are heading. Weak up close."}
+  - {id: skiff, name: Skiff, text: "Comes in packs, straight at you, and wrecks itself on your hull."}
+  - {id: gun-skiff, name: Gun skiff, text: "Circles out of reach and stings with one small gun on each side."}
+  - {id: powder-skiff, name: Powder skiff, text: "Full of powder. The crew lights the fuse and jumps. Best shot while still among its friends."}
+  - {id: hook-skiff, name: Hook skiff, text: "Throws a hook and drags on you until the pack catches up. Distance parts the rope."}
+  - {id: guard-brig, name: Guard Brig, text: "Shields its leader. Flank it or sink it first."}
+  - {id: blocking-schooner, name: Blocking Schooner, text: "Cuts across your course. Turn before the guns come around."}
+  - {id: pursuit-schooner, name: Pursuit Schooner, text: "Waits for you to fire before it charges. Keep one side loaded."}
 bosses:
   - {id: kraken, name: The Kraken, img: codex/kraken, clip: clips/now-kraken, omen: Something vast moves below., text: "Bursts up from below, then brings its arms down along marked lanes. Shoot off the arms that lie on the water, and strike when it has spent itself."}
   - {id: tidewyrm, name: The Tidewyrm, img: codex/tidewyrm, clip: clips/now-tidewyrm, omen: "Scales break the water, and do not end.", text: "Circles, then lunges down lanes. Wounded, it closes its coils around you. Soft while it lies winded. A rock stuns it."}
@@ -16,14 +19,15 @@ bosses:
   - {id: reefback, name: The Reefback, img: codex/reefback, clip: clips/now-reefback, omen: The reef ahead is moving., text: "Shut in its shell, it hurls coral. Shots break the coral off, and the shell with it. Soft when it comes out to breathe, but mind the beak."}
   - {id: corpse-whale, name: The Corpse Whale, img: codex/corpse-whale, clip: clips/now-corpsewhale, omen: Something long dead swims under the ice., text: "Breathes frost, then dives and stabs up through the sea with its tusk. It must come up to breathe, so wait beside the hole in the ice that bubbles."}
 captains:
-  - {id: warden, name: The Warden, img: codex/warden, clip: clips/now-warden, omen: The warden bars the harbor!, text: "A heavy flagship. Stay off its side when its guns run out, then answer while it reloads."}
-  - {id: tide-caller, name: The Tide Caller, img: codex/tide-caller, clip: clips/now-tidecaller, text: "Sends great waves down a blue lane between volleys. Sail around the end of the wave."}
-  - {id: raid-leader, name: The Raid Leader, img: codex/raid-leader, clip: clips/now-raidleader, text: "A large raider with a crew of its own. Broadsides, and nothing else."}
-  - {id: blackbeard, name: Blackbeard, wip: true, text: "Charges out of his own smoke and throws grenades. Soft once his fuses burn out. Beware three last laps."}
-  - {id: caleuche, name: El Caleuche, wip: true, text: "Raises drowned crews to fight for her, and lies open while she does. Sink them all to break her."}
-  - {id: pale-lady, name: The Pale Lady, wip: true, text: "Fades, glides to your other side and fires two volleys. Spent and soft right after."}
-  - {id: powder-baron, name: The Powder Baron, wip: true, text: "Lays powder kegs across your bow, fights, then lights them all. Two of his own kegs break him."}
-  - {id: red-whaler, name: The Red Whaler, wip: true, text: "Her harpoon drags you into her guns. Break the rope by distance or damage, and strike while the winch is jammed."}
+  - {id: warden, name: Heavy Gunship, img: codex/warden, clip: clips/now-warden, text: "A heavy flagship. Stay off its side when its guns run out, then answer while it reloads."}
+  - {id: tide-caller, name: Wave Frigate, img: codex/tide-caller, clip: clips/now-tidecaller, text: "Sends great waves down a blue lane between volleys. Sail around the end of the wave."}
+  - {id: raid-leader, name: Lead Frigate, img: codex/raid-leader, clip: clips/now-raidleader, text: "A flagship with a crew of its own. Broadsides, and nothing else."}
+  - {id: blackbeard, name: Smoke Gunship, wip: true, text: "Charges out of his own smoke and throws grenades. Soft once his fuses burn out. Beware three last laps."}
+  - {id: caleuche, name: Summoner Brig, wip: true, text: "Raises drowned crews to fight for her, and lies open while she does. Sink them all to break her."}
+  - {id: pale-lady, name: Ghost Frigate, wip: true, text: "Fades, glides to your other side and fires two volleys. Spent and soft right after."}
+  - {id: powder-baron, name: Powder Frigate, wip: true, text: "Lays powder kegs across your bow, fights, then lights them all. Two of his own kegs break him."}
+  - {id: red-whaler, name: Harpoon Brig, wip: true, text: "Her harpoon drags you into her guns. Break the rope by distance or damage, and strike while the winch is jammed."}
+  - {id: ghost-gunship, name: Ghost Gunship, wip: true, text: "Crosses your course for a short time. Close the distance before it vanishes."}
 ambushers:
   - {id: megalodon, name: Megalodon, img: codex/sea-shark, clip: clips/now-shark, text: "Hunts the Ship Graveyard. Circles as a shadow, then leaps clean out of the water."}
   - {id: grave-leviathan, name: Grave leviathan, img: codex/sea-bones, text: "What still swims in Leviathan's Grave, long after it should have stopped."}

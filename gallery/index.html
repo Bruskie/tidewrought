@@ -2,11 +2,11 @@
 layout: page
 title: Gallery
 art: storm
-lead: The game as it looks today, newest first. All ships are works in progress, with models that still need cleaning up. The rest of the art will change too.
+lead: Staged encounters and port screens from the prototype, alongside Beauty Studio renders and isolated tests. Choose a picture to enlarge it or play a clip. Storm Call contains lightning flashes.
 ---
 {% assign now = site.data.gallery | where_exp: "s", "s.archive != true" %}
 <div class="wrap">
 <div class="chips" role="group" aria-label="Show"><button type="button" aria-pressed="true" data-show="">Everything</button><button type="button" aria-pressed="false" data-show="clip">Clips</button>{% assign gs = now | group_by: "group" %}{% for g in gs %}<button type="button" aria-pressed="false" data-show="{{ g.name }}">{{ g.name }}</button>{% endfor %}</div>
-{% include shots.html items=now start=18 big=true %}
+{% include shots.html items=now %}
 <p class="more">Older pictures are kept in the <a href="{{ '/archive/' | relative_url }}">archive</a>.</p>
 </div>

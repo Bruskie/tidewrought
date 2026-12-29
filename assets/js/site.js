@@ -1,15 +1,5 @@
 {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Clips load and play only while they are on screen.
-  const eye = new IntersectionObserver(list => {
-    for (const { target: v, isIntersecting } of list) {
-      if (!isIntersecting) { v.pause(); continue; }
-      if (!v.src) v.src = v.dataset.src;
-      v.play().catch(() => {});
-    }
-  }, { rootMargin: '80px' });
-  if (!still) document.querySelectorAll('video.loop').forEach(v => eye.observe(v));
-
   // Before and after sliders.
   document.querySelectorAll('.slide input').forEach(i =>
     i.addEventListener('input', () => i.parentNode.style.setProperty('--x', i.value + '%')));
@@ -47,12 +37,13 @@
   const stage = box.querySelector('.stage');
   const text = box.querySelector('.line p');
   let row = [], at = 0;
-  const show = n => {
+  const show = (n, direct = false) => {
     at = (n + row.length) % row.length;
     const d = row[at].dataset;
     const m = document.createElement(d.clip ? 'video' : 'img');
-    if (d.clip) Object.assign(m, { muted: true, loop: true, playsInline: true, controls: true, autoplay: !still, poster: d.full + '.webp', src: d.full + '.mp4' });
+    if (d.clip) Object.assign(m, { muted: true, playsInline: true, controls: true, autoplay: !still && !d.full.endsWith('/bolt') && direct, poster: d.full + '.webp', src: d.full + '.mp4' });
     else Object.assign(m, { src: d.full + '.webp', alt: d.title });
+    if (d.clip) m.setAttribute('aria-label', d.title);
     stage.replaceChildren(m);
     const b = document.createElement('b');
     b.textContent = d.title;
@@ -63,7 +54,7 @@
     const s = e.target.closest('[data-full]');
     if (s) {
       row = s.matches('.shot') ? [...document.querySelectorAll('.shot')].filter(x => x.offsetParent) : [s];
-      show(row.indexOf(s));
+      show(row.indexOf(s), true);
       box.showModal();
       box.querySelector('[data-go="0"]').focus();
     }
@@ -78,35 +69,47 @@
   });
   box.addEventListener('close', () => stage.replaceChildren());
 
-  // Choose which foe to look at on the home page.
-  const picks = document.querySelectorAll('[data-hunt]');
-  picks.forEach(p => p.addEventListener('click', () => {
-    picks.forEach(o => {
-      o.setAttribute('aria-pressed', o === p);
-      document.getElementById('hunt-' + o.dataset.hunt).hidden = o !== p;
-    });
-  }));
-
-  // The shipyard: one picture for each hull and paint.
-  document.querySelectorAll('.yard').forEach(yard => {
-    const berth = yard.querySelector('.berth');
-    const pick = name => yard.querySelector(`[name=${name}]:checked`);
-    yard.addEventListener('change', () => {
-      const hull = pick('hull'), paint = pick('paint');
-      const next = new Image();
-      yard.next = next;
-      next.onload = () => {
-        if (yard.next !== next) return;
-        berth.src = next.src;
-        berth.alt = [hull, paint].map(x => x.closest('label').querySelector('b').textContent).join(', ');
-      };
-      next.src = `${yard.dataset.path}${hull.value}_${paint.value}.webp`;
-    });
+  // Shipyard and the compact hull selector on the home page.
+  document.querySelectorAll('.helm').forEach(yard => {
+    const hulls = [...yard.querySelectorAll('[data-hull]')];
+    const model = yard.querySelector('.model');
+    const status = yard.querySelector('.load-error');
+    const link = yard.querySelector('.outfit');
+    const angles = yard.querySelectorAll('[data-view]');
+    let active = hulls[0];
+    let stern = false;
+    angles.forEach(angle => angle.addEventListener('click', () => {
+      stern = angle.dataset.view === 'stern';
+      angles.forEach(a => a.setAttribute('aria-pressed', a === angle));
+      select(active);
+    }));
+    function select(button) {
+      active = button;
+      const hull = button.dataset.hull;
+      const paint = yard.querySelector('[name="finish"]:checked');
+      const finish = paint?.nextElementSibling.textContent.trim() || 'Navy and gold';
+      const caption = button.textContent.trim() + ' · ' + finish;
+      hulls.forEach(b => b.setAttribute('aria-pressed', b === button));
+      yard.querySelectorAll('[data-spec]').forEach(s => s.hidden = s.dataset.spec !== hull);
+      if (link) link.hash = hull;
+      status.textContent = '';
+      model.alt = caption + (stern ? ', stern view' : ', bow view');
+      const src = yard.dataset.fleet + hull + (stern ? '-aft-' : '-') + (paint?.value || '3') + '.webp';
+      if (model.getAttribute('src') !== src) model.src = src;
+      yard.querySelector('figcaption span').textContent = caption;
+    }
+    model.addEventListener('error', () => status.textContent = 'Portrait unavailable. Try another finish.');
+    hulls.forEach(b => b.addEventListener('click', () => {
+      select(b);
+      if (!link) history.replaceState(null, '', '#' + active.dataset.hull);
+    }));
+    yard.addEventListener('change', () => select(active));
+    const fromHash = () => select(hulls.find(b => b.id === location.hash.slice(1)) || active);
+    if (!link) {
+      fromHash();
+      addEventListener('hashchange', fromHash);
+      // The browser can restore radio values after pageshow on Back.
+      addEventListener('pageshow', () => setTimeout(fromHash, 0));
+    }
   });
-
-  // The header turns solid once the page moves.
-  const top = document.querySelector('.top');
-  const solid = () => top.classList.toggle('solid', scrollY > 30);
-  addEventListener('scroll', solid, { passive: true });
-  solid();
 }

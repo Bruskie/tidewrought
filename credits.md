@@ -23,7 +23,9 @@ The music and sounds are stand-ins until the game has its own.
 ## Art and type
 
 - Smoke, fire and blast sprites, and the fog that ships stir, build on CC0 work, including [Cheap Ground Fog](https://atsaturn.itch.io/godot-cheap-ground-fog) by AtSaturn.
-- The paintings on this site, such as the home page, spell and chart pictures, are art from the game's menus and early designs. They were made with an image generator for this project. Every clip and picture in the gallery, archive, comparisons and codex, other than the spell paintings, comes from the game or its models.
+- The paintings on this site, including spell and chart pictures, are art from the game's menus and early designs. They were made with an image generator for this project. Every clip and picture in the gallery, archive, comparisons and codex, other than the spell paintings, comes from the game or its models.
+- Beauty Studio renders use the game’s models, arranged and lit for the camera. The sailing and port screenshots use staged game states. Clips are silent.
+- [Alegreya SC]({{ '/assets/fonts/alegreyasc-OFL.txt' | relative_url }}) and [Alegreya Sans]({{ '/assets/fonts/alegreyasans-OFL.txt' | relative_url }}) by the Alegreya and Alegreya Sans project authors, under the SIL Open Font License.
 - IM Fell DW Pica SC by Igino Marini, under the [SIL Open Font License](https://openfontlicense.org).
 - EB Garamond by the EB Garamond Project Authors, under the [SIL Open Font License](https://openfontlicense.org).
 

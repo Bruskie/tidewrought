@@ -2,31 +2,41 @@
 layout: page
 title: Codex
 art: abyss
-lead: The ships you sail, everything that wants to sink them, and the seas they share. All of the art is a work in progress.
+lead: Choose a hull, learn the warning signs and see what lives in six different seas. Encounter footage, spell pictures and wildlife are from the December 24 build.
 ---
 {% assign c = site.data.codex %}
-<nav class="wrap chips jump" aria-label="Codex chapters"><a href="#monsters">Monsters</a><a href="#captains">Captains</a><a href="#your-ship">Your ship</a><a href="#enemy-fleet">Enemy fleet</a><a href="#seas">Seas</a><a href="#spells">Spells</a><a href="#wildlife">Wildlife</a></nav>
-<section class="wrap" id="monsters"><div class="title"><h2>Monsters</h2></div><p class="intro">You get one warning before each of them. It is written under the name. These are the current models from the game, and they will be updated as they improve.</p><div class="foes two">
+<nav class="wrap chips jump" aria-label="Codex chapters"><a href="#your-ship">Your ship</a><a href="#monsters">Monsters</a><a href="#captains">Captains</a><a href="#enemy-fleet">Enemy fleet</a><a href="#seas">Seas</a><a href="#spells">Spells</a><a href="#wildlife">Wildlife</a></nav>
+<section class="wrap" id="your-ship">
+<div class="title"><h2>Your ship</h2><a href="{{ '/shipyard/' | relative_url }}">Open the Shipyard</a></div>
+<p class="intro">The five test hulls each have a fighting style. Choose one to see the rig, try four finishes and compare starting stats. The Skiff belongs to the enemy fleet.</p>
+<div class="register">{% for h in site.data.shipyard.hulls %}
+<a href="{{ '/shipyard/' | relative_url }}#{{ h.id }}"><img src="{{ '/assets/media/fleet/' | append: h.id | append: '-3.webp' | relative_url }}" alt="" width="1440" height="1080"><b>{{ h.name }}</b><span>{{ h.trait }}</span><small>{{ h.guns }} guns per side</small></a>
+{% endfor %}</div>
+<ul class="todo tactics">
+<li><b>Aim the guns</b><span>Hold the left mouse button and point into the firing sector. Hits build aether for gun skills and spells.</span></li>
+<li><b>Read the warning</b><span>Dash with Shift or brace with Space. Brace in the last quarter second to stop the whole blow.</span></li>
+<li><b>Risk the next sea</b><span>The net pulls in finds within 38 metres. Clear a sea in the Deep for 15% more luck. Damage and spent repairs carry over.</span></li>
+</ul>
+</section>
+<section class="wrap" id="monsters"><div class="title"><h2>Monsters</h2></div><p class="intro">Listen for an omen before the attack. The old fight clips show what to watch for.</p><div class="foes two">
 {% for s in c.bosses %}{% include foe.html foe=s %}{% endfor %}
 </div><h3 class="sub">Ambushers</h3><p class="intro">These give no warning at all.</p><div class="foes">
 {% for s in c.ambushers %}{% include foe.html foe=s %}{% endfor %}
 </div></section>
-<section class="sea" id="captains"><div class="wrap"><div class="title"><h2>Captains</h2></div><p class="intro">They lead raids, hold harbors, or refuse to stay drowned.</p><p class="intro note">Their ships are works in progress. Some are still being built, the rest need cleaning up.</p><div class="foes">
+<section class="sea" id="captains"><div class="wrap"><div class="title"><h2>Captains</h2></div><p class="intro">They lead raids, hold harbors, or refuse to stay drowned.</p><p class="intro note">The prototype now names enemies by hull and attack. Older clips still show the earlier names and models.</p><div class="foes">
 {% for s in c.captains %}{% unless s.wip %}{% include foe.html foe=s %}{% endunless %}{% endfor %}
-</div><h3 class="sub">Ships still being built</h3><ul class="todo five">
+</div><h3 class="sub">Other threats</h3><ul class="todo five">
 {% for s in c.captains %}{% if s.wip %}<li id="{{ s.id }}"><b>{{ s.name }}</b><span>{{ s.text }}</span></li>{% endif %}{% endfor %}
 </ul></div></section>
-<section class="wrap" id="your-ship"><div class="title"><h2>Your ship</h2><a href="{{ '/shipyard/' | relative_url }}">Open the shipyard</a></div><p class="intro">There are no ship types to choose from. You build your own ship from a hull, sails, guns and fittings, and paint it how you like.</p>
-<a class="wide" href="{{ '/shipyard/' | relative_url }}">{% include pic.html file="yard/dressed_frigate_bow" alt="A customized ship in the dry dock" %}<span class="wiptag">Work in progress</span></a>
+<section class="wrap" id="enemy-fleet"><div class="title"><h2>Enemy fleet</h2></div>
+<div class="threats">{% for s in c.fleet %}{% assign kind = s.name | split: ' ' | last | downcase %}
+<article id="{{ s.id }}"><img loading="lazy" alt="" width="72" height="72" src="{{ '/assets/media/fleet/' | append: kind | append: '-icon.png' | relative_url }}"><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}</div>
 </section>
-<section class="wrap" id="enemy-fleet"><div class="title"><h2>Enemy fleet</h2></div><p class="intro note">Work in progress. These models still need cleaning up and will change.</p><div class="cards fleet four">
-{% for s in c.fleet %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<span class="wiptag">Work in progress</span><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
-</div></section>
 <section class="wrap" id="seas"><div class="title"><h2>Seas</h2></div><div class="seas">
 {% for s in c.seas %}<article id="{{ s.id }}">{% include pic.html file=s.img alt=s.name %}<div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
 </div></section>
-<section class="sea" id="spells"><div class="wrap"><div class="title"><h2>Spells</h2></div><p class="intro">{{ c.spells.size }} ways to turn the sea against someone. Choose a painting to see the spell in the game.</p><div class="cards three spells" data-first="9">
-{% for s in c.spells %}{% assign n = s.img | remove_first: 'spells/' %}<article><button type="button" data-full="{{ '/assets/media/' | append: s.img | relative_url }}" data-title="{{ s.name }}" data-note="In the current game." data-date="{{ c.filmed | date: '%B %-d, %Y' }}" aria-label="See {{ s.name }} in the game"><img src="{{ '/assets/art/spells/' | append: n | append: '.webp' | relative_url }}" alt="" loading="lazy"></button><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
+<section class="sea" id="spells"><div class="wrap"><div class="title"><h2>Spells</h2></div><p class="intro">The star chart holds 24 spells. Four more moves belong to ships outside the chart — Riptide, Moon tide, Thunder broadside and Ram dash. Choose a painting to see an earlier cast.</p><div class="cards three spells" data-first="9">
+{% for s in c.spells %}{% assign n = s.img | remove_first: 'spells/' %}<article><button type="button" data-full="{{ '/assets/media/' | append: s.img | relative_url }}" data-title="{{ s.name }}" data-note="Earlier spell study." data-date="{{ c.filmed | date: '%B %-d, %Y' }}" aria-label="See {{ s.name }} in the game"><img src="{{ '/assets/art/spells/' | append: n | append: '.webp' | relative_url }}" alt="" loading="lazy"></button><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
 </div></div></section>
 <section class="wrap" id="wildlife"><div class="title"><h2>Wildlife</h2></div><p class="intro">Harmless. They scatter from ships and spells.</p><ul class="life">
 {% for n in c.life %}{% assign f = n | slugify | prepend: 'life/' %}<li>{% include pic.html file=f alt=n %}<span>{{ n }}</span></li>{% endfor %}

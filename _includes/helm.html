@@ -1,0 +1,38 @@
+<div class="helm" data-fleet="{{ '/assets/media/fleet/' | relative_url }}">
+  <div class="hulls" role="group" aria-label="Choose a hull">
+  {% for h in site.data.shipyard.hulls %}
+    <button type="button" {% if include.paint %}id="{{ h.id }}" {% endif %}data-hull="{{ h.id }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">
+      <img src="{{ '/assets/media/fleet/' | append: h.id | append: '-icon.png' | relative_url }}" width="64" height="64" alt="">{{ h.name }}
+    </button>
+  {% endfor %}
+  </div>
+  <div class="dockview">
+    <figure>
+      {% if include.paint %}<div class="angles" role="group" aria-label="Camera angle">
+        <button type="button" data-view="bow" aria-pressed="true">Bow</button>
+        <button type="button" data-view="stern" aria-pressed="false">Stern</button>
+      </div>{% endif %}
+      <img class="model" src="{{ '/assets/media/fleet/frigate-3.webp' | relative_url }}" width="1440" height="1080" alt="Frigate in navy and gold, seen from the bow" {% unless include.paint %}loading="lazy"{% endunless %} decoding="async">
+    <figcaption class="plate" aria-live="polite">Beauty Studio &nbsp; / &nbsp; <span>Frigate · Navy and gold</span></figcaption></figure>
+    <div class="manifest">
+      <div aria-live="polite">
+      {% for h in site.data.shipyard.hulls %}
+        <div data-spec="{{ h.id }}" {% unless forloop.first %}hidden{% endunless %}>
+          <small class="rubric">{{ h.trait }}</small><h3>{{ h.name }}</h3>
+          <dl><div><dt>Base hull</dt><dd>{{ h.hull }}</dd></div><div><dt>Guns per side</dt><dd>{{ h.guns }}</dd></div></dl>
+          <p>{{ h.text }}</p>
+        </div>
+      {% endfor %}
+      </div>
+      {% if include.paint %}
+      <fieldset class="paints"><legend>Paint &amp; cloth</legend>
+      {% for p in site.data.shipyard.paints %}
+        <label><input type="radio" name="finish" value="{{ p.id }}" {% if p.id == 3 %}checked{% endif %}>
+        <span><i style="background:linear-gradient(115deg,{{ p.colors[0] }} 35%,{{ p.colors[1] }} 35% 67%,{{ p.colors[2] }} 67%)"></i>{{ p.name }}</span></label>
+      {% endfor %}
+      </fieldset>
+      {% else %}<a href="{{ '/shipyard/' | relative_url }}#frigate" class="btn line outfit">Try the finishes</a>{% endif %}
+      <p class="load-error" role="status"></p>
+    </div>
+  </div>
+</div>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#04090d">
 <link rel="icon" href="{{ '/assets/tide-mark.svg' | relative_url }}" type="image/svg+xml">
-<link rel="preload" href="{{ '/assets/fonts/FellSC.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/AlegreyaSC-Bold.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% seo %}
 {% feed_meta %}
@@ -23,13 +23,13 @@
 </main>
 <footer>
 <div class="wrap foot">
-<p>TideWrought is a dark fantasy naval game for PC, on its way to a playable alpha. Every ship on this site is a work in progress and its model still needs cleaning up. Monsters and all other art will change too.</p>
-<p class="links"><a href="{{ '/journal/' | relative_url }}">Journal</a><a href="{{ '/roadmap/' | relative_url }}">Roadmap</a><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a><a href="{{ '/credits/' | relative_url }}">Credits</a></p>
+<p>TideWrought is a single-player naval action RPG in development for PC. These pages follow the prototype. Ships, rules and artwork are still changing.</p>
+<p class="links"><a href="{{ '/compare/' | relative_url }}">Then and now</a><a href="{{ '/archive/' | relative_url }}">Archive</a><a href="{{ '/journal/' | relative_url }}">Journal</a><a href="{{ '/roadmap/' | relative_url }}">Roadmap</a><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a><a href="{{ '/credits/' | relative_url }}">Credits</a></p>
 </div>
 </footer>
 <dialog id="box" aria-label="Picture">
 <div class="stage"></div>
-<div class="line"><p></p><span><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-go="0">Close</button></span></div>
+<div class="line"><p aria-live="polite"></p><span><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-go="0">Close</button></span></div>
 </dialog>
 <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>

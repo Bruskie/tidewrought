@@ -1,19 +1,19 @@
 title: TideWrought
 tagline: Development log
-description: Follow the making of TideWrought, a dark fantasy naval action roguelite. New pictures, builds, the roadmap and a journal.
+description: Explore five ships, aim a broadside and risk one more sea in TideWrought, a dark fantasy naval action RPG in development for PC.
 # Change these two if the repository gets another name or owner.
 url: "https://bruskie.github.io"
 baseurl: "/tidewrought"
 permalink: /journal/:title/
 timezone: America/Chicago
 markdown: kramdown
-image: /assets/share.jpg
+image: /assets/fleet-share.jpg
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
 defaults:
   - scope: {path: "", type: posts}
-    values: {layout: post, image: /assets/share.jpg}
+    values: {layout: post, image: /assets/fleet-share.jpg}
   - scope: {path: ""}
-    values: {image: /assets/share.jpg}
+    values: {image: /assets/fleet-share.jpg}
 exclude: [README.md, tools, Gemfile, Gemfile.lock, vendor]
