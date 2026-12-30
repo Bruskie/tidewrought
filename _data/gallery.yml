@@ -1,26 +1,26 @@
 # File paths are relative to assets/media. Clips need both a poster and a silent MP4.
 # First six appear on the home page. The set field also feeds the Shipyard.
-- {title: "Between two broadsides", file: fleet/guns, date: 2026-12-29, group: Gameplay, note: "Aimed fire in the ice. The gold sector shows the guns’ reach and red marks warn of incoming fire."}
-- {title: "Into the net", file: fleet/net2, date: 2026-12-29, group: Gameplay, note: "A Fire cyclone lamp, Heavy guns and a Dash ram floating off the starboard side."}
-- {title: "Call a cyclone", file: fleet/wind2, date: 2026-12-29, group: Gameplay, note: "The vortex cuts through a pack of ships at close range."}
-- {title: "Through the squall", file: fleet/storm4, date: 2026-12-29, group: Gameplay, note: "Following the wake through a tempest from the sailing camera."}
-- {title: "Take it home?", file: fleet/choice, date: 2026-12-29, group: Gameplay, note: "Three finds, 82 salvage and 61% hull left. The first decision in the Deep."}
-- {title: "Fitting carronades", file: fleet/refit, date: 2026-12-29, group: Shipyard, set: yard, note: "The dock previews a change from 27 to 36 broadside damage."}
-- {title: "Five hulls", file: fleet/hulls, date: 2026-12-29, group: Shipyard, set: yard, note: "Comparing the current fleet in port."}
-- {title: "The Chart House", file: fleet/harbor, date: 2026-12-29, group: Shipyard, set: yard, note: "Back in harbor to plan another voyage."}
-- {title: "A turn in the studio", file: fleet/wardrobe, clip: true, date: 2026-12-29, group: Studio, set: sail, note: "A turntable test in Beauty Studio. Watch the finish change along the hull."}
-- {title: "Across the seam", file: fleet/detail-masthead, date: 2026-12-29, group: Studio, set: sail, note: "One gold emblem spans the two halves of the sail."}
-- {title: "Two inks", file: fleet/detail-sails, date: 2026-12-29, group: Studio, set: sail, note: "A split print on the full rig."}
-- {title: "Cabin lights", file: fleet/detail-stern, date: 2026-12-29, group: Studio, set: wood, note: "Looking into the stern windows."}
-- {title: "At the bow", file: fleet/detail-figurehead, date: 2026-12-29, group: Studio, set: wood, note: "Close on the carved figurehead."}
-- {title: "Starboard guns", file: fleet/detail-starboard-guns, date: 2026-12-29, group: Studio, set: wood, note: "The painted band runs just below the gunports."}
-- {title: "An open deck", file: fleet/detail-deck, date: 2026-12-29, group: Studio, note: "A view down onto the planks with the rig hidden."}
-- {title: "Under sail", file: fleet/crossing, date: 2026-12-29, group: Studio, note: "A Sloop crossing a sculpted wave in Beauty Studio."}
-- {title: "A salvo in gold", file: fleet/fire, date: 2026-12-29, group: Studio, note: "A Frigate firing on a display base in Beauty Studio."}
-- {title: "After the hit", file: fleet/mast, date: 2026-12-29, group: Studio, note: "A damaged Brig, staged in Beauty Studio."}
-- {title: "Over the rail", file: fleet/fall, clip: true, date: 2026-12-29, group: Tests, note: "Damage test on the Frigate. Watch the falling mast pull the sails into the sea."}
-- {title: "Wind scythes", file: fleet/gust, clip: true, date: 2026-12-27, group: Tests, note: "Earlier hulls, side by side at one fifth speed. Watch the gust catch the edge of the smaller ship."}
-- {title: "Storm Call · flashes", file: fleet/bolt, clip: true, date: 2026-12-27, group: Tests, note: "Lightning flashes. An earlier test comparing the old and revised bolts in slow motion."}
+- {title: "Between two broadsides", file: fleet/guns, date: 2026-12-29, group: Gameplay, status: Work in progress, note: "Aimed fire in the ice. The gold sector shows the guns’ reach and red marks warn of incoming fire."}
+- {title: "Into the net", file: fleet/net2, date: 2026-12-29, group: Gameplay, status: Work in progress, note: "A Fire cyclone lamp, Heavy guns and a Dash ram floating off the starboard side."}
+- {title: "Call a cyclone", file: fleet/wind2, date: 2026-12-29, group: Gameplay, status: Work in progress, note: "The vortex cuts through a pack of ships at close range."}
+- {title: "Through the squall", file: fleet/storm4, date: 2026-12-29, group: Gameplay, status: Work in progress, note: "Following the wake through a tempest from the sailing camera."}
+- {title: "Take it home?", file: fleet/choice, date: 2026-12-29, group: Gameplay, status: Work in progress, note: "Three finds, 82 salvage and 61% hull left. The first decision in the Deep."}
+- {title: "Fitting carronades", file: fleet/refit, date: 2026-12-29, group: Shipyard, status: Work in progress, set: yard, note: "The dock previews a change from 27 to 36 broadside damage."}
+- {title: "Five hulls", file: fleet/hulls, date: 2026-12-29, group: Shipyard, status: Work in progress, set: yard, note: "Comparing the current fleet in port."}
+- {title: "The Chart House", file: fleet/harbor, date: 2026-12-29, group: Shipyard, status: Work in progress, set: yard, note: "Back in harbor to plan another voyage."}
+- {title: "A turn of the hull", file: fleet/wardrobe, clip: true, date: 2026-12-29, group: Renders, set: sail, note: "A staged turntable test. Watch the finish change along the hull."}
+- {title: "Across the seam", file: fleet/detail-masthead, date: 2026-12-29, group: Renders, set: sail, note: "One gold emblem spans the two halves of the sail."}
+- {title: "Two inks", file: fleet/detail-sails, date: 2026-12-29, group: Renders, set: sail, note: "A split print on the full rig."}
+- {title: "Cabin lights", file: fleet/detail-stern, date: 2026-12-29, group: Renders, set: wood, note: "Looking into the stern windows."}
+- {title: "At the bow", file: fleet/detail-figurehead, date: 2026-12-29, group: Renders, set: wood, note: "Close on the carved figurehead."}
+- {title: "Starboard guns", file: fleet/detail-starboard-guns, date: 2026-12-29, group: Renders, set: wood, note: "The painted band runs just below the gunports."}
+- {title: "An open deck", file: fleet/detail-deck, date: 2026-12-29, group: Renders, note: "A view down onto the planks with the rig hidden."}
+- {title: "Under sail", file: fleet/crossing, date: 2026-12-29, group: Renders, note: "A Sloop posed on a sculpted wave."}
+- {title: "A salvo in gold", file: fleet/fire, date: 2026-12-29, group: Renders, note: "A Frigate firing on a display base."}
+- {title: "After the hit", file: fleet/mast, date: 2026-12-29, group: Renders, note: "A Brig posed after a mast break."}
+- {title: "Over the rail", file: fleet/fall, clip: true, date: 2026-12-29, group: Tests, status: Work in progress, note: "Damage test on the Frigate. Watch the falling mast pull the sails into the sea."}
+- {title: "Wind scythes", file: fleet/gust, clip: true, date: 2026-12-27, group: Tests, status: Work in progress, note: "Earlier hulls, side by side at one fifth speed. Watch the gust catch the edge of the smaller ship."}
+- {title: "Storm Call · flashes", file: fleet/bolt, clip: true, date: 2026-12-27, group: Tests, status: Work in progress, note: "Lightning flashes. An earlier test comparing the old and revised bolts in slow motion."}
 
 # Earlier builds
 - {title: "Shipyard", file: gallery/now-shipyard, date: 2026-12-24, group: Shipyard, note: "The hull, sails, guns and other parts can be changed.", archive: true}

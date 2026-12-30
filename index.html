@@ -4,7 +4,7 @@ layout: default
 {% assign post = site.posts.first %}
 {% assign fresh = site.data.gallery | where_exp: "s", "s.archive != true" | slice: 0, 6 %}
 <section class="flagship">
-  <img class="hero-art" src="{{ '/assets/media/fleet/attack.webp' | relative_url }}" width="2304" height="1296" fetchpriority="high" alt="A Frigate firing a broadside on a sculpted sea in Beauty Studio">
+  <img class="hero-art" src="{{ '/assets/media/fleet/attack.webp' | relative_url }}" width="2304" height="1296" fetchpriority="high" alt="A staged Frigate firing a broadside on a sculpted sea">
   <div class="wrap">
     <div class="pitch">
       <p class="rubric">Single-player naval action RPG &nbsp; / &nbsp; PC</p>
@@ -13,7 +13,7 @@ layout: default
       <div class="acts"><a class="btn" href="#fleet">Choose a ship</a><a class="btn line" href="#fresh">See gameplay</a></div>
     </div>
   </div>
-  <span class="plate">Frigate &nbsp; / &nbsp; Studio render</span>
+  <span class="plate"><strong>Work in progress</strong> Frigate · Staged render</span>
 </section>
 <div class="dispatch"><div class="wrap">
   <a href="{{ post.url | relative_url }}"><small class="rubric">Journal &nbsp; · &nbsp; {{ post.date | date: "%b %-d" }}</small><strong>{{ post.title }} &nbsp; →</strong></a>

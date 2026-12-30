@@ -16,4 +16,4 @@ defaults:
     values: {layout: post, image: /assets/fleet-share.jpg}
   - scope: {path: ""}
     values: {image: /assets/fleet-share.jpg}
-exclude: [README.md, tools, Gemfile, Gemfile.lock, vendor]
+exclude: [AGENTS.md, README.md, tools, Gemfile, Gemfile.lock, vendor]

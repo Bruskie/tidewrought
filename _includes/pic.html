@@ -1,7 +1,17 @@
 {%- comment -%} file, alt, clip, eager {%- endcomment -%}
 {%- assign base = '/assets/media/' | append: include.file -%}
+{%- assign media_entry = site.data.gallery | where: "file", include.file | first -%}
+{%- assign media_status = media_entry.status -%}
+{%- if media_entry.group == 'Renders' -%}
+  {%- assign media_status = media_status | default: 'Work in progress' -%}
+{%- endif -%}
+{%- if media_entry.baked or media_status == 'Approved' -%}
+  {%- assign media_status = nil -%}
+{%- endif -%}
+{%- if media_status -%}<span class="marked-media">{%- endif -%}
 {%- if include.clip and include.controls -%}
 <video controls muted playsinline preload="none" poster="{{ base | append: '.webp' | relative_url }}" src="{{ base | append: '.mp4' | relative_url }}" aria-label="{{ include.alt | escape }}"></video>
 {%- else -%}
 <img src="{{ base | append: '.webp' | relative_url }}" alt="{{ include.alt | escape }}" {% unless include.eager %}loading="lazy" {% endunless %}decoding="async">
 {%- endif -%}
+{%- if media_status -%}<span class="render-status">{{ media_status | escape }}</span></span>{%- endif -%}

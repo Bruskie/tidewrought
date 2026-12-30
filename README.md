@@ -21,7 +21,15 @@ the roadmap and the first comparison. Keep the first six pictures focused
 on gameplay. The Shipyard also shows gallery entries tagged with a set of
 `sail`, `wood` or `yard`. Leave older media in place for journal links.
 
-Use Beauty Studio for 4:3 views of each hull in four finishes, named
+## Public media
+
+Follow the game checkout's `tools/style_lab/PUBLIC_RENDERS.md` for shot recipes, delivery and review. Keep internal tool names off public media and captions. Show **Work in progress** once for unfinished work.
+
+- Register the extensionless file key in `_data/gallery.yml` and reuse it in the journal. Staged images use `group: Renders` and default to Work in progress. For current gameplay and other groups set `status: Work in progress` explicitly. Set the full status text for a prototype or draft.
+- Set `baked: true` only when the status is already in the picture or both the video and poster. Use `status: Approved` to omit the overlay only with owner approval. A standalone download or social preview such as `assets/fleet-share.jpg` needs the status in its pixels.
+- For sliders put the common status in `_data/compare.yml`. Side-by-side pictures use the gallery records. Check the home hero and interactive ship plates separately. Verify desktop, mobile, enlarged images and clips after the build.
+
+Use 4:3 views of each hull in four finishes, named
 `<hull>-<paint ID>.webp`, `<hull>-aft-<paint ID>.webp`, and a transparent `<hull>-icon.png`. Keep the
 initial Frigate and navy finish in sync with `_includes/helm.html`.
 Check each portrait from a direct link such as `/shipyard/#brig`.

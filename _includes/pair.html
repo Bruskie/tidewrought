@@ -9,12 +9,15 @@
 <img class="was" src="{{ b }}" alt="{{ p.title | escape }}, before" loading="lazy">
 <span class="tag l">{% unless p.was contains "The " %}Before · {% endunless %}{{ p.was }}</span><span class="tag r">{% unless p.now contains "The " %}After · {% endunless %}{{ p.now }}</span>
 <i class="bar" aria-hidden="true"></i>
+{% if p.status and p.status != 'Approved' and p.baked != true %}<span class="render-status">{{ p.status | escape }}</span>{% endif %}
 <input type="range" min="0" max="100" value="50" aria-label="Slide between before and after, {{ p.title | escape }}">
 </div>
 {% else %}
 <div class="two">
-<figure><img src="{{ b }}" alt="{{ p.title | escape }}, before" loading="lazy"><figcaption>{% unless p.was contains "The " %}Before · {% endunless %}{{ p.was }}</figcaption></figure>
-<figure><img src="{{ a }}" alt="{{ p.title | escape }}, after" loading="lazy"><figcaption>{% unless p.now contains "The " %}After · {% endunless %}{{ p.now }}</figcaption></figure>
+{% assign before_alt = p.title | append: ', before' %}
+{% assign after_alt = p.title | append: ', after' %}
+<figure>{% include pic.html file=p.before alt=before_alt %}<figcaption>{% unless p.was contains "The " %}Before · {% endunless %}{{ p.was }}</figcaption></figure>
+<figure>{% include pic.html file=p.after alt=after_alt %}<figcaption>{% unless p.now contains "The " %}After · {% endunless %}{{ p.now }}</figcaption></figure>
 </div>
 {% endif %}
 </article>

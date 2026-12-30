@@ -45,6 +45,8 @@
     else Object.assign(m, { src: d.full + '.webp', alt: d.title });
     if (d.clip) m.setAttribute('aria-label', d.title);
     stage.replaceChildren(m);
+    const badge = row[at].querySelector('.render-status');
+    if (badge) stage.append(badge.cloneNode(true));
     const b = document.createElement('b');
     b.textContent = d.title;
     text.replaceChildren(b, ` ${d.note ? d.note + ' ' : ''}${d.date}`);

@@ -1,8 +1,8 @@
 # Newest first. Add a pair after a big update.
 #   same: true  when both pictures are taken from the same camera (gives a slider)
 #   same: false shows them next to each other
-- {title: "Oak beneath the paint", same: true, before: fleet/oak, after: fleet/trim, was: "Oak", now: "Weathered navy", text: "Drag across the gunports to see where the paint wears through. Both finishes are from the same build."}
-- {title: "A broadside leaves its mark", same: true, before: fleet/hull00, after: fleet/hull03, was: "Intact", now: "Critical", text: "Follow the planks just above the waterline and the tears in the sails. Two damage states in Beauty Studio."}
+- {title: "Oak beneath the paint", same: true, status: Work in progress, before: fleet/oak, after: fleet/trim, was: "Oak", now: "Weathered navy", text: "Drag across the gunports to see where the paint wears through. Both finishes are from the same build."}
+- {title: "A broadside leaves its mark", same: true, status: Work in progress, before: fleet/hull00, after: fleet/hull03, was: "Intact", now: "Critical", text: "Follow the planks just above the waterline and the tears in the sails. Two staged damage states on the same hull."}
 - {title: "Shopping for guns", same: false, before: gallery/now-shipyard-guns, after: fleet/refit, was: "December 24", now: "December 29", text: "The ship stays in view as you weigh the bonuses on a new set of guns."}
 - {title: "Aiming a broadside", same: false, before: clips/now-duel, after: fleet/guns, was: "December 24", now: "December 29", text: "The gold sector now shows where to bring your guns to bear."}
 - {title: The Raid Leader, same: true, before: compare/raid-leader-close-before, after: compare/raid-leader-close-after, was: The old model, now: "The new model, in progress", text: "Raiders now follow a ship that looks worth following."}

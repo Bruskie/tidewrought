@@ -227,6 +227,18 @@ footer{margin-top:3rem;padding:3.5rem 0 2.5rem;background:linear-gradient(#04090
 dialog{overflow:auto;width:min(1500px,100vw - 1.5rem);max-width:none;max-height:96svh;margin:auto;padding:0;border:1px solid var(--gold);background:var(--ink);color:var(--text)}
 dialog::backdrop{background:#010304eb}
 .stage img,.stage video{width:100%;max-height:calc(100svh - 7rem);object-fit:contain}
+.marked-media,.stage{display:block;position:relative;min-width:0}
+.shot .marked-media{height:100%}
+.render-status,.plate strong{background:#06121eed;color:#ffe4ae;border-left:2px solid var(--gold);padding:.32rem .56rem;font:700 .72rem/1.25 var(--body);letter-spacing:.06em;text-transform:uppercase;pointer-events:none}
+.render-status{position:absolute;left:.7rem;top:.7rem;max-width:calc(100% - 1.4rem)}
+.shot .render-status{max-width:calc(100% - 6.5rem)}
+.dockview .plate,.flagship .plate{display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap;max-width:calc(100% - 1.2rem);text-shadow:0 1px 4px #000}
+.plate strong{font-size:inherit}
+@media(max-width:600px){
+  .render-status{left:.45rem;top:.45rem;font-size:.65rem}
+  .dockview .plate,.flagship .plate{letter-spacing:.04em;gap:.32rem;font-size:.65rem}
+  .plate strong{padding:.24rem .38rem}
+}
 .line p{flex:1}
 dialog .line{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.6rem;padding:.8rem 1.3rem 1rem}
 dialog .line b{font:400 1.45rem/1.1 var(--display);color:var(--bone);margin-right:.5rem}
